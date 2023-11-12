@@ -2,20 +2,20 @@
 
 - [Commands](Commands)
   - pacx auth
-    - [create](Commands/pacx-auth-create)
-    - [list](Commands/pacx-auth-list)
-    - [ping](Commands/pacx-auth-ping)
-    - [select](Commands/pacx-auth-select)
+    - [create](pacx-auth-create)
+    - [list](pacx-auth-list)
+    - [ping](pacx-auth-ping)
+    - [select](pacx-auth-select)
   - column
-    - [create](Commands/pacx-column-create)
-    - [exportMetadata](Commands/pacx-column-exportMetadata)
+    - [create](pacx-column-create)
+    - [exportMetadata](pacx-column-exportMetadata)
   - rel
     - create
-      - [n1](Commands/pacx-rel-create-n1)
+      - [n1](pacx-rel-create-n1)
   - solution
-    - [create](Commands/pacx-solution-create)
-    - [delete](Commands/pacx-solution-delete)
-    - [setDefault](Commands/pacx-solution-setDefault)
+    - [create](pacx-solution-create)
+    - [delete](pacx-solution-delete)
+    - [setDefault](pacx-solution-setDefault)
   - table
-    - [create](Commands/pacx-table-create)
-    - [delete](Commands/pacx-table-delete)
+    - [create](pacx-table-create)
+    - [delete](pacx-table-delete)
