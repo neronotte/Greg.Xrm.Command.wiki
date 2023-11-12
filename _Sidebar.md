@@ -1,0 +1,21 @@
+### Usage
+
+- [Commands](Commands)
+  - pacx auth
+    - [create](Commands/pacx-auth-create)
+    - [list](Commands/pacx-auth-list)
+    - [ping](Commands/pacx-auth-ping)
+    - [select](Commands/pacx-auth-select)
+  - column
+    - [create](Commands/pacx-column-create)
+    - [exportMetadata](Commands/pacx-column-exportMetadata)
+  - rel
+    - create
+      - [n1](Commands/pacx-rel-create-n1)
+  - solution
+    - [create](Commands/pacx-solution-create)
+    - [delete](Commands/pacx-solution-delete)
+    - [setDefault](Commands/pacx-solution-setDefault)
+  - table
+    - [create](Commands/pacx-table-create)
+    - [delete](Commands/pacx-table-delete)
