@@ -1,7 +1,6 @@
 ﻿Creates a new table in the dataverse environment that has previously been selected via `pacx auth select`
 
 ## Arguments
-
 | Long Name                          | Short Name | Required? | Description                                              | Default value | Valid values                                                                             |
 |------------------------------------|------------|-----------|----------------------------------------------------------|---------------|------------------------------------------------------------------------------------------|
 | `name`                             | `n`        | Y         |                                                          | -             | String                                                                                   |
@@ -18,3 +17,14 @@
 | `primaryAttributeRequiredLevel`    | `par`      | N         |                                                          | -             | Nullable`1                                                                               |
 | `primaryAttributeMaxLength`        | `palen`    | N         |                                                          | -             | Nullable`1                                                                               |
 | `solution`                         | `s`        | N         | The name of the solution where the table will be created | -             | String                                                                                   |
+## Usage
+This command can be used to create a new table specifying a minimun set of information. You can simply type
+
+```Command
+pacx table create --name "My Table"
+```
+
+to create a new table named "My Table" in the solution set as default via `pacx solution setDefault`.
+The table schema name will be generated automatically extrapolating only chars, numbers and underscores from the display name,setting them lowercase, prefixed with the solution's publisher prefix.
+In this case, if the publisher prefix is `greg`), the generated schema name will be `greg_mytable`
+

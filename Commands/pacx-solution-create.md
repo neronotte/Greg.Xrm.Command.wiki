@@ -2,7 +2,6 @@
 creating also the publisher [if needed].
 
 ## Arguments
-
 | Long Name                  | Short Name | Required? | Description                                                                                                              | Default value | Valid values |
 |----------------------------|------------|-----------|--------------------------------------------------------------------------------------------------------------------------|---------------|--------------|
 | `name`                     | `n`        | Y         | The display name of the solution to create                                                                               | -             | String       |
