@@ -1,6 +1,12 @@
 ﻿Creates a new column on a given Dataverse table
 
+## Aliases
+
+```Console
+pacx create column
+```
 ## Arguments
+
 | Long Name             | Short Name | Required? | Description                                                                                                                  | Default value | Valid values                                                                                                                                                                                                 |
 |-----------------------|------------|-----------|------------------------------------------------------------------------------------------------------------------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `table`               | `t`        | Y         | The name of the entity for which you want to create an attribute                                                             | -             | String                                                                                                                                                                                                       |

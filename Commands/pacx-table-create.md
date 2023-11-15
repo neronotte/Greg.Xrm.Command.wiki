@@ -1,6 +1,12 @@
 ﻿Creates a new table in the dataverse environment that has previously been selected via `pacx auth select`
 
+## Aliases
+
+```Console
+pacx create table
+```
 ## Arguments
+
 | Long Name                          | Short Name | Required? | Description                                              | Default value | Valid values                                                                             |
 |------------------------------------|------------|-----------|----------------------------------------------------------|---------------|------------------------------------------------------------------------------------------|
 | `name`                             | `n`        | Y         |                                                          | -             | String                                                                                   |
@@ -18,6 +24,7 @@
 | `primaryAttributeMaxLength`        | `palen`    | N         |                                                          | -             | Nullable`1                                                                               |
 | `solution`                         | `s`        | N         | The name of the solution where the table will be created | -             | String                                                                                   |
 ## Usage
+
 This command can be used to create a new table specifying a minimun set of information. You can simply type
 
 ```Command

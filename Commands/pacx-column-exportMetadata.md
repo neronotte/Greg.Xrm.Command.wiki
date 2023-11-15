@@ -1,6 +1,7 @@
 ﻿Exports the metadata definition of a given column (for documentation purpose)
 
 ## Arguments
+
 | Long Name | Short Name | Required? | Description                                                                                             | Default value | Valid values |
 |-----------|------------|-----------|---------------------------------------------------------------------------------------------------------|---------------|--------------|
 | `table`   | `t`        | Y         | The name of the table containing the column to export                                                   | -             | String       |

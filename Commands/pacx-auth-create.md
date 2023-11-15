@@ -1,6 +1,7 @@
 ﻿Create and store authentication profiles on this computer
 
 ## Arguments
+
 | Long Name | Short Name | Required? | Description                                                                                                               | Default value | Valid values |
 |-----------|------------|-----------|---------------------------------------------------------------------------------------------------------------------------|---------------|--------------|
 | `name`    | `n`        | Y         | The name you want to give to this authentication profile (maximum 30 characters).                                         | -             | String       |
