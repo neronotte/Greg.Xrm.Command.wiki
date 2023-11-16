@@ -1,21 +1,24 @@
-### Usage
+﻿### Command list
 
-- [Commands](Commands)
-  - pacx auth
-    - [pacx auth create](pacx-auth-create)
-    - [pacx auth list](pacx-auth-list)
-    - [pacx auth ping](pacx-auth-ping)
-    - [pacx auth select](pacx-auth-select)
-  - pacx column
-    - [pacx column create](pacx-column-create)
-    - [pacx column exportMetadata](pacx-column-exportMetadata)
-  - pacx rel
-    - pacx rel create
-      - [pacx rel create n1](pacx-rel-create-n1)
-  - pacx solution
-    - [pacx solution create](pacx-solution-create)
-    - [pacx solution delete](pacx-solution-delete)
-    - [pacx solution setDefault](pacx-solution-setDefault)
-  - pacx table
-    - [pacx table create](pacx-table-create)
-    - [pacx table delete](pacx-table-delete)
+- pacx table
+  - [pacx table create](pacx-table-create)
+  - [pacx table delete](pacx-table-delete)
+- pacx solution
+  - pacx solution component
+    - [pacx solution component getDependencies](pacx-solution-component-getDependencies)
+  - [pacx solution create](pacx-solution-create)
+  - [pacx solution delete](pacx-solution-delete)
+  - [pacx solution getDefault](pacx-solution-getDefault)
+  - [pacx solution setDefault](pacx-solution-setDefault)
+- pacx rel
+  - pacx rel create
+    - [pacx rel create n1](pacx-rel-create-n1)
+- pacx column
+  - [pacx column create](pacx-column-create)
+  - [pacx column exportMetadata](pacx-column-exportMetadata)
+  - [pacx column getDependencies](pacx-column-getDependencies)
+- pacx auth
+  - [pacx auth create](pacx-auth-create)
+  - [pacx auth list](pacx-auth-list)
+  - [pacx auth ping](pacx-auth-ping)
+  - [pacx auth select](pacx-auth-select)
