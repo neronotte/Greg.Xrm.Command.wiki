@@ -1,0 +1,2 @@
+﻿# Greg.Xrm.Command
+
