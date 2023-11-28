@@ -76,7 +76,8 @@ public class DoSomethingCommand
 ```
 
 > **PLEASE NOTE**: All validators from the `System.ComponentModel.DataAnnotations` namespace are supported and managed by the commanding infrastructure.
-> For complex validations, the suggested approach is to use the Validation Attributes provided by the above namespace, and/or implement [IValidatableObject](https://learn.microsoft.com/it-it/dotnet/api/system.componentmodel.dataannotations.ivalidatableobject) in your command class
+> For complex validations, the suggested approach is to use the Validation Attributes provided by the above namespace, and/or implement [IValidatableObject](https://learn.microsoft.com/it-it/dotnet/api/system.componentmodel.dataannotations.ivalidatableobject) in your command class.
+> Avoid adding validation logic in you Command Executor class, unless you need to rely on external services for your validations (e.g. if you need to validate an info against Dataverse data).
 
 ### The command executor class
 
