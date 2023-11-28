@@ -9,6 +9,7 @@
   - [pacx auth select](pacx-auth-select)
 - pacx column
   - [pacx column create](pacx-column-create)
+  - [pacx column delete](pacx-column-delete)
   - [pacx column exportMetadata](pacx-column-exportMetadata)
   - [pacx column getDependencies](pacx-column-getDependencies)
 - pacx rel
@@ -24,3 +25,4 @@
 - pacx table
   - [pacx table create](pacx-table-create)
   - [pacx table delete](pacx-table-delete)
+  - [pacx table exportMetadata](pacx-table-exportMetadata)
