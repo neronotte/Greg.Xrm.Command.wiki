@@ -89,10 +89,46 @@ Command business logic must be wrapped in a class called **command executor**. A
 ```C#
 public class DoSomethingCommandExecutor : ICommandExecutor<DoSomethingCommand>
 {
-    public async Task ExecuteAsync(DeleteCommand command, CancellationToken cancellationToken)
+    public async Task ExecuteAsync(DoSomethingCommand command, CancellationToken cancellationToken)
     {
         ...
     }
 }
 ```
 
+Command executors are activated via Dependency Injection pipelines, so any dependency required by your command should be injected via constructor parameters.
+2 commond dependencies that are used by all commands are:
+
+- `IOutput`: interface that must be used to write something in the output stream of the command. 
+- `IOrganizationServiceRepository`: interface that must be used to access the connection to the CRM.
+
+> **Important!**: Don't write directly using Console.Write(), always use IOutput to write to the output stream.
+
+This means that, most of the time, your command executor should look like this:
+
+```C#
+public class DoSomethingCommandExecutor : ICommandExecutor<DoSomethingCommand>
+{
+    private readonly IOutput output;
+    private readonly IOrganizationServiceRepository organizationServiceRepository;
+
+    public DeleteCommandExecutor(
+        IOutput output, 
+        IOrganizationServiceRepository organizationServiceRepository)
+    {
+        this.output = output;
+        this.organizationServiceRepository = organizationServiceRepository;
+    }
+
+    public async Task ExecuteAsync(DoSomethingCommand command, CancellationToken cancellationToken)
+    {
+        this.output.Write($"Connecting to the current dataverse environment...");
+        var crm = await this.organizationServiceRepository.GetCurrentConnectionAsync();
+        this.output.WriteLine("Done", ConsoleColor.Green);
+
+        /* ... your logic here ... */
+    }
+}
+```
+
+Now you're ready to enjoy writing commands!
