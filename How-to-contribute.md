@@ -30,8 +30,8 @@ public class DoSomethingCommand
 
 Command class name must end with `Command`, and must be decorated with the `[Command]` attribute to specify:
 
-- The **verbs **the command must respond to
-- The text to be provided when user asks for **help **on the command
+- The **verbs** the command must respond to
+- The text to be provided when user asks for **help** on the command
 
 In the following example, command can be invoked via `pacx do something`:
 
