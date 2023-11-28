@@ -2,8 +2,10 @@
 
 - pacx auth
   - [pacx auth create](pacx-auth-create)
+  - [pacx auth delete](pacx-auth-delete)
   - [pacx auth list](pacx-auth-list)
   - [pacx auth ping](pacx-auth-ping)
+  - [pacx auth rename](pacx-auth-rename)
   - [pacx auth select](pacx-auth-select)
 - pacx column
   - [pacx column create](pacx-column-create)

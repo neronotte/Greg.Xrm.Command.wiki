@@ -1,4 +1,4 @@
-﻿Create and store authentication profiles on this computer
+﻿Create and store authentication profiles on this computer. Can be also used to update an existing authentication profile.
 
 ## Arguments
 
