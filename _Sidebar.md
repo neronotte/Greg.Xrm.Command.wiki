@@ -12,6 +12,10 @@
   - [pacx column delete](pacx-column-delete)
   - [pacx column exportMetadata](pacx-column-exportMetadata)
   - [pacx column getDependencies](pacx-column-getDependencies)
+- pacx history
+  - [pacx history clear](pacx-history-clear)
+  - [pacx history get](pacx-history-get)
+  - [pacx history setLenght](pacx-history-setLenght)
 - pacx rel
   - pacx rel create
     - [pacx rel create n1](pacx-rel-create-n1)
