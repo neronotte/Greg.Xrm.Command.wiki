@@ -1,32 +1,32 @@
 ﻿### Command list
 
 - pacx auth
-  - [pacx auth create](pacx-auth-create)
-  - [pacx auth delete](pacx-auth-delete)
-  - [pacx auth list](pacx-auth-list)
-  - [pacx auth ping](pacx-auth-ping)
-  - [pacx auth rename](pacx-auth-rename)
-  - [pacx auth select](pacx-auth-select)
+  - [pacx create](pacx-create)
+  - [pacx delete](pacx-delete)
+  - [pacx list](pacx-list)
+  - [pacx ping](pacx-ping)
+  - [pacx rename](pacx-rename)
+  - [pacx select](pacx-select)
 - pacx column
-  - [pacx column create](pacx-column-create)
-  - [pacx column delete](pacx-column-delete)
-  - [pacx column exportMetadata](pacx-column-exportMetadata)
-  - [pacx column getDependencies](pacx-column-getDependencies)
+  - [pacx create](pacx-create)
+  - [pacx delete](pacx-delete)
+  - [pacx exportMetadata](pacx-exportMetadata)
+  - [pacx getDependencies](pacx-getDependencies)
 - pacx history
-  - [pacx history clear](pacx-history-clear)
-  - [pacx history get](pacx-history-get)
-  - [pacx history setLenght](pacx-history-setLenght)
+  - [pacx clear](pacx-clear)
+  - [pacx get](pacx-get)
+  - [pacx setLenght](pacx-setLenght)
 - pacx rel
-  - pacx rel create
-    - [pacx rel create n1](pacx-rel-create-n1)
+  - pacx create
+    - [pacx n1](pacx-n1)
 - pacx solution
-  - pacx solution component
-    - [pacx solution component getDependencies](pacx-solution-component-getDependencies)
-  - [pacx solution create](pacx-solution-create)
-  - [pacx solution delete](pacx-solution-delete)
-  - [pacx solution getDefault](pacx-solution-getDefault)
-  - [pacx solution setDefault](pacx-solution-setDefault)
+  - pacx component
+    - [pacx getDependencies](pacx-getDependencies)
+  - [pacx create](pacx-create)
+  - [pacx delete](pacx-delete)
+  - [pacx getDefault](pacx-getDefault)
+  - [pacx setDefault](pacx-setDefault)
 - pacx table
-  - [pacx table create](pacx-table-create)
-  - [pacx table delete](pacx-table-delete)
-  - [pacx table exportMetadata](pacx-table-exportMetadata)
+  - [pacx create](pacx-create)
+  - [pacx delete](pacx-delete)
+  - [pacx exportMetadata](pacx-exportMetadata)

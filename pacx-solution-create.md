@@ -1,5 +1,5 @@
 ﻿Creates a new unmanaged solution in the current Dataverse environment,
-creating also the publisher [if needed].
+also creating the publisher, if needed.
 
 ## Arguments
 
