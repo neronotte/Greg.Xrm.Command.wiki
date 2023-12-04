@@ -19,6 +19,8 @@
 - pacx rel
   - pacx rel create
     - [pacx rel create n1](pacx-rel-create-n1)
+    - [pacx rel create nn](pacx-rel-create-nn)
+  - [pacx rel delete](pacx-rel-delete)
 - pacx solution
   - pacx solution component
     - [pacx solution component getDependencies](pacx-solution-component-getDependencies)

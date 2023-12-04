@@ -1,4 +1,4 @@
-﻿Creates a new N-1 relationship
+﻿Creates a new many-to-one relationship between two tables
 
 ## Arguments
 
@@ -22,4 +22,4 @@
 | `lookupDisplayName` | `ldn`      | N         | The display name of the lookup attribute. If not specified, the display name of the parent table is taken as default.                                                         | -              | String                                                 |
 | `lookupSchemaName`  | `lsn`      | N         | The schema name of the lookup attribute. If not specified, the                                                                                                                | -              | String                                                 |
 | `requiredLevel`     | `r`        | N         | The required level of the lookup attribute.                                                                                                                                   | -              | None, SystemRequired, ApplicationRequired, Recommended |
-| `solution`          | `s`        | N         | The name of the unmanaged solution to which you want to add this attribute.                                                                                                   | -              | String                                                 |
+| `solution`          | `s`        | N         | The name of the unmanaged solution to which you want to add this relationship.                                                                                                | -              | String                                                 |
