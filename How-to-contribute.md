@@ -91,7 +91,7 @@ Command business logic must be wrapped in a class called **command executor**. A
 ```C#
 public class DoSomethingCommandExecutor : ICommandExecutor<DoSomethingCommand>
 {
-    public async Task ExecuteAsync(DoSomethingCommand command, CancellationToken cancellationToken)
+    public async Task<CommandResult> ExecuteAsync(DoSomethingCommand command, CancellationToken cancellationToken)
     {
         ...
     }
@@ -122,15 +122,45 @@ public class DoSomethingCommandExecutor : ICommandExecutor<DoSomethingCommand>
         this.organizationServiceRepository = organizationServiceRepository;
     }
 
-    public async Task ExecuteAsync(DoSomethingCommand command, CancellationToken cancellationToken)
+    public async Task<CommandResult> ExecuteAsync(DoSomethingCommand command, CancellationToken cancellationToken)
     {
         this.output.Write($"Connecting to the current dataverse environment...");
         var crm = await this.organizationServiceRepository.GetCurrentConnectionAsync();
         this.output.WriteLine("Done", ConsoleColor.Green);
 
         /* ... your logic here ... */
+
+        return CommandResult.Success();
     }
 }
 ```
+### Command result management
+
+The `ExecuteAsync` method returns a `CommandResult` instance. That object can be used to return values from the command (e.g., `table create` command returns the **table ID** and the **primary attribute ID**), or to instruct the commanding infrastructure that something wrong happened.
+
+If you want to return values for the command, you can use a dictionary-like approach:
+
+```C#
+var result = CommandResult.Success();
+result["Table ID"] = response.EntityId;
+result["Primary Column ID"] = response.AttributeId;
+return result;
+```
+
+Otherwise, if you need to return an Exception, you can do the following:
+
+```C#
+try
+{
+   ...do something...
+}
+catch(Exceptio ex)
+{
+    return CommandResult.Fail(ex.Message, ex);
+}
+```
+
+> **Please note**: The commanding infrastructure will print out automatically the command result values and/or the exceptions, you don't need to do any specific logic to printout those values in your command logic.
+
 
 Now you're ready to enjoy writing commands!
