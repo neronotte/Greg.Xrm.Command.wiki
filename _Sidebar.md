@@ -20,6 +20,7 @@
   - pacx rel create
     - [pacx rel create n1](pacx-rel-create-n1)
     - [pacx rel create nn](pacx-rel-create-nn)
+    - [pacx rel create poly](pacx-rel-create-poly)
   - [pacx rel delete](pacx-rel-delete)
 - pacx solution
   - pacx solution component
