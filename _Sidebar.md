@@ -1,38 +1,38 @@
 ﻿### Command list
 
-- pacx auth
+- [pacx auth](pacx-auth)
   - [pacx auth create](pacx-auth-create)
   - [pacx auth delete](pacx-auth-delete)
   - [pacx auth list](pacx-auth-list)
   - [pacx auth ping](pacx-auth-ping)
   - [pacx auth rename](pacx-auth-rename)
   - [pacx auth select](pacx-auth-select)
-- pacx column
+- [pacx column](pacx-column)
   - [pacx column create](pacx-column-create)
   - [pacx column delete](pacx-column-delete)
   - [pacx column exportMetadata](pacx-column-exportMetadata)
   - [pacx column getDependencies](pacx-column-getDependencies)
-- pacx history
+- [pacx history](pacx-history)
   - [pacx history clear](pacx-history-clear)
   - [pacx history get](pacx-history-get)
   - [pacx history setLenght](pacx-history-setLenght)
-- pacx rel
-  - pacx rel create
+- [pacx rel](pacx-rel)
+  - [pacx rel create](pacx-rel-create)
     - [pacx rel create n1](pacx-rel-create-n1)
     - [pacx rel create nn](pacx-rel-create-nn)
     - [pacx rel create poly](pacx-rel-create-poly)
   - [pacx rel delete](pacx-rel-delete)
-- pacx solution
-  - pacx solution component
+- [pacx solution](pacx-solution)
+  - [pacx solution component](pacx-solution-component)
     - [pacx solution component getDependencies](pacx-solution-component-getDependencies)
   - [pacx solution create](pacx-solution-create)
   - [pacx solution delete](pacx-solution-delete)
   - [pacx solution getDefault](pacx-solution-getDefault)
   - [pacx solution setDefault](pacx-solution-setDefault)
-- pacx table
+- [pacx table](pacx-table)
   - [pacx table create](pacx-table-create)
   - [pacx table delete](pacx-table-delete)
   - [pacx table exportMetadata](pacx-table-exportMetadata)
-- pacx unifiedrouting
+- [pacx unifiedrouting](pacx-unifiedrouting)
   - [pacx unifiedrouting agentstatus](pacx-unifiedrouting-agentstatus)
   - [pacx unifiedrouting queuestatus](pacx-unifiedrouting-queuestatus)
