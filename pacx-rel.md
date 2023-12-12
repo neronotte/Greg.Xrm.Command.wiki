@@ -1,8 +1,8 @@
 ﻿Executes operations on Dataverse relationships between tables
 
-## Namespaces
+## Command Groups
 
-| Namespace                              | Description                                         |
+| Command Group                          | Description                                         |
 |----------------------------------------|-----------------------------------------------------|
 | [**pacx rel create**](pacx-rel-create) | Creates a new relationship between Dataverse tables |
 

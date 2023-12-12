@@ -1,2 +1,16 @@
-﻿# Greg.Xrm.Command
+﻿# Greg.Xrm.Command ⁓ aka PACX
+
+PACX is a command line tool to interact with Dynamics 365 and Power Platform environments. It can be used to automate tasks that would otherwise require a lot of manual work. It can be also used to perform tasks that are not possible to do with the standard user interface.
+
+## Command Groups
+
+| Command group                                  | Description                                                   |
+|------------------------------------------------|---------------------------------------------------------------|
+| [**pacx auth**](pacx-auth)                     | Manage how you authenticate to Dataverse environments         |
+| [**pacx column**](pacx-column)                 | Execute manipulations on Dataverse columns                    |
+| [**pacx history**](pacx-history)               | Provides access to the command history                        |
+| [**pacx rel**](pacx-rel)                       | Executes operations on Dataverse relationships between tables |
+| [**pacx solution**](pacx-solution)             | Manages how you work with Dataverse solutions                 |
+| [**pacx table**](pacx-table)                   | Execute manipulations on Dataverse tables                     |
+| [**pacx unifiedrouting**](pacx-unifiedrouting) | Execute manipulations on unified routing settings             |
 

@@ -1,8 +1,8 @@
 ﻿Manages how you work with Dataverse solutions
 
-## Namespaces
+## Command Groups
 
-| Namespace                                              | Description                                         |
+| Command Group                                          | Description                                         |
 |--------------------------------------------------------|-----------------------------------------------------|
 | [**pacx solution component**](pacx-solution-component) | Actions applicable to Dataverse solution components |
 
@@ -10,8 +10,7 @@
 
 | Command                                                  | Description                                                                                                    |
 |----------------------------------------------------------|----------------------------------------------------------------------------------------------------------------|
-| [**pacx solution create**](pacx-solution-create)         | Creates a new unmanaged solution in the current Dataverse environment,
-also creating the publisher, if needed. |
+| [**pacx solution create**](pacx-solution-create)         | Creates a new unmanaged solution in the current Dataverse environment, also creating the publisher, if needed. |
 | [**pacx solution delete**](pacx-solution-delete)         | Deletes a solution from the current Dataverse environment                                                      |
 | [**pacx solution getDefault**](pacx-solution-getDefault) | Gets the default solution for the current environment, if it has been set via `solution setDefault`            |
 | [**pacx solution setDefault**](pacx-solution-setDefault) | Sets the default solution for the current environment                                                          |
