@@ -3,7 +3,7 @@
 ## Aliases
 
 ```Console
-pacx ur queuestatus
+pacx ur queueStatus
 ```
 ## Usage
 

@@ -34,5 +34,5 @@
   - [pacx table delete](pacx-table-delete)
   - [pacx table exportMetadata](pacx-table-exportMetadata)
 - [pacx unifiedrouting](pacx-unifiedrouting)
-  - [pacx unifiedrouting agentstatus](pacx-unifiedrouting-agentstatus)
-  - [pacx unifiedrouting queuestatus](pacx-unifiedrouting-queuestatus)
+  - [pacx unifiedrouting agentStatus](pacx-unifiedrouting-agentStatus)
+  - [pacx unifiedrouting queueStatus](pacx-unifiedrouting-queueStatus)
