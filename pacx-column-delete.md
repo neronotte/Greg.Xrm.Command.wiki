@@ -1,4 +1,4 @@
-﻿Deletes a column from a table.
+﻿Deletes a column from a given Dataverse table.
 
 ## Aliases
 
@@ -7,7 +7,7 @@ pacx delete column
 ```
 ## Arguments
 
-| Long Name    | Short Name | Required? | Description                                                       | Default value | Valid values |
-|--------------|------------|-----------|-------------------------------------------------------------------|---------------|--------------|
-| `table`      | `t`        | Y         | The name of the entity for which you want to create an attribute. | -             | String       |
-| `schemaName` | `sn`       | Y         | The schema name of the attribute.                                 | -             | String       |
+| Long Name    | Short Name | Required? | Description                                                      | Default value | Valid values |
+|--------------|------------|-----------|------------------------------------------------------------------|---------------|--------------|
+| `table`      | `t`        | Y         | The schema name of the table that contains the column to delete. | -             | String       |
+| `schemaName` | `sn`       | Y         | The schema name of the column to delete.                         | -             | String       |
