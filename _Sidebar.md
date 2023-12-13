@@ -15,7 +15,7 @@
 - [pacx history](pacx-history)
   - [pacx history clear](pacx-history-clear)
   - [pacx history get](pacx-history-get)
-  - [pacx history setLenght](pacx-history-setLenght)
+  - [pacx history setLength](pacx-history-setLength)
 - [pacx rel](pacx-rel)
   - [pacx rel create](pacx-rel-create)
     - [pacx rel create n1](pacx-rel-create-n1)
