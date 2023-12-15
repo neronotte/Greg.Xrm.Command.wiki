@@ -1,4 +1,4 @@
-﻿Creates a new table in the dataverse environment that has previously been selected via `pacx auth select`
+﻿Get the agent status with the primary email/domain name provided. Optionally, you can specify a date in order to get agent status at that time. It uses the Dataverse environment selected using `pacx auth select`
 
 ## Aliases
 
