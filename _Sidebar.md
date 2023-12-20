@@ -28,6 +28,7 @@
   - [pacx solution create](pacx-solution-create)
   - [pacx solution delete](pacx-solution-delete)
   - [pacx solution getDefault](pacx-solution-getDefault)
+  - [pacx solution getPublisherList](pacx-solution-getPublisherList)
   - [pacx solution setDefault](pacx-solution-setDefault)
 - [pacx table](pacx-table)
   - [pacx table create](pacx-table-create)
