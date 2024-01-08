@@ -33,3 +33,6 @@ Starting from `v1.2024.1.113` PACX is able to detect and run external plugins. T
 
 > PACX will terminate when the command ends, thus remember to put a breakpoint in your code to stop the debugger, otherwise the pacx window will disappear making harder to check what's going on.
 
+### What's next?
+
+Now let's take a look on [how to deploy your plugin locally](How-to-‐-Deploy-your-plugin-locally) for day-by-day use.
