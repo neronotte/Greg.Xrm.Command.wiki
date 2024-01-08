@@ -1,4 +1,4 @@
-﻿Execute manipulations on Dataverse columns
+﻿
 
 ## Commands
 

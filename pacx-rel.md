@@ -1,10 +1,10 @@
-﻿Executes operations on Dataverse relationships between tables
+﻿
 
 ## Command Groups
 
-| Command Group                          | Description                                         |
-|----------------------------------------|-----------------------------------------------------|
-| [**pacx rel create**](pacx-rel-create) | Creates a new relationship between Dataverse tables |
+| Command Group                          | Description |
+|----------------------------------------|-------------|
+| [**pacx rel create**](pacx-rel-create) |             |
 
 ## Commands
 
