@@ -9,7 +9,7 @@ The plugin architecture and behavior is inspired by the one implemented by [XrmT
 If you want to start working with plugins, follow the below how-to(s):
 
 - [Create your first plugin](How-to-‐-Create-your-first-Plugin)
-- Debug your plugin
+- [Debug your plugin](How-to-‐-Debug-your-first-plugin)
 - Deploy your plugin
 - Make your plugin available to the community
 
