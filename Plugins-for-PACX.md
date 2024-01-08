@@ -1,16 +1,17 @@
+## Introduction to Plugins
+
 > **Plugins** are an experimental feature currently in preview, may be subject to change in future releases.
 
-Plugins are a different way to extend PACX features without affecting its own direct codebase.
-The plugin logic and behavior is similar/inspired to the one implemented by [XrmToolbox](https://www.xrmtoolbox.com/).
+Plugins are a different way to extend PACX features without affecting its own direct codebase. 
+It's basically a .NET 7 DLL containing commands the PACX is able to load and execute at runtime.
+The plugin architecture and behavior is inspired by the one implemented by [XrmToolbox](https://www.xrmtoolbox.com/).
 
-If you want to start working with plugins, follow the below howto(s):
+If you want to start working with plugins, follow the below how-to(s):
 
 - Create your first plugin
 - Debug your plugin
 - Deploy your plugin
 - Make your plugin available to the community
-
-
 
 ## Credits
 - [XrmToolbox](https://www.xrmtoolbox.com/)
