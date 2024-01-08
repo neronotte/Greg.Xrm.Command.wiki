@@ -4,7 +4,7 @@ In our [previous article](How-to-‐-Create-your-first-Plugin) we created our fi
 
 ## Create a new launch profile
 
-Starting from `v1.2024.1.113` PACX is able to detect and run external plugins. To test and debug your own plugin you need to instruct PACX to load it, and VS to attach the debugger to the running process. You can do it creating a new Launch Profile in Visual Studio.
+Starting from `v1.2024.1.115` PACX is able to detect and run external plugins. To test and debug your own plugin you need to instruct PACX to load it, and VS to attach the debugger to the running process. You can do it creating a new Launch Profile in Visual Studio.
 
 1) On the Visual Studio **Run selector** command bar button, click on **\<plugin name\> Debug Properties**
 
