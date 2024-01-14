@@ -1,10 +1,10 @@
-﻿
+﻿Manages how you work with Dataverse solutions
 
 ## Command Groups
 
-| Command Group                                          | Description |
-|--------------------------------------------------------|-------------|
-| [**pacx solution component**](pacx-solution-component) |             |
+| Command Group                                          | Description                                         |
+|--------------------------------------------------------|-----------------------------------------------------|
+| [**pacx solution component**](pacx-solution-component) | Actions applicable to Dataverse solution components |
 
 ## Commands
 
