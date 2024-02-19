@@ -42,3 +42,5 @@
 - [pacx unifiedrouting](pacx-unifiedrouting)
   - [pacx unifiedrouting agentStatus](pacx-unifiedrouting-agentStatus)
   - [pacx unifiedrouting queueStatus](pacx-unifiedrouting-queueStatus)
+- [pacx webresources](pacx-webresources)
+  - [pacx webresources init](pacx-webresources-init)
