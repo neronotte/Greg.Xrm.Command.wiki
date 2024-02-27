@@ -43,4 +43,7 @@
   - [pacx unifiedrouting agentStatus](pacx-unifiedrouting-agentStatus)
   - [pacx unifiedrouting queueStatus](pacx-unifiedrouting-queueStatus)
 - [pacx webresources](pacx-webresources)
+  - [pacx webresources applyIcons](pacx-webresources-applyIcons)
+  - [pacx webresources create](pacx-webresources-create)
+    - [pacx webresources create js](pacx-webresources-create-js)
   - [pacx webresources init](pacx-webresources-init)
