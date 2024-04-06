@@ -13,12 +13,14 @@ The command will create a **.wr.pacx** file in the specified folder. That file w
 
 - From scratch, assuming no WebResource is already present in your solution
 - By synchronizing the folder with the WebResources in a given solution (using the --remote argument)
+
 If starting from scratch, the command will create the following folder structure:
 
-- **<publisher prefix>**: the folder that will contain the WebResources organized by publisher prefix (e.g. new, fabrikam, etc)
+- **publisher prefix with underscore**: the folder that will contain the WebResources organized by publisher prefix (e.g. new_, fabrikam_, etc)
   - **images**: the folder that will contain the images (png, svg, etc) used by your solution
   - **scripts**: the folder that will contain the JavaScript files for Forms or Ribbons
   - **pages**: the folder that will contain the custom HTML webresources
+
 If starting from a remote solution, it will create a folder structure reflecting the one in the solution.
 
 In both cases, a remote solution must be present and set as default solution for the environment (or provided using the --solution argument), because it is needed to determine the **publisher prefix** to set as root folder.
