@@ -38,7 +38,7 @@
   - [pacx solution setDefault](pacx-solution-setDefault)
 - [pacx table](pacx-table)
   - [pacx table create](pacx-table-create)
-  - [pacx table define-migration-strategy](pacx-table-define-migration-strategy)
+  - [pacx table defineMigrationStrategy](pacx-table-defineMigrationStrategy)
   - [pacx table delete](pacx-table-delete)
   - [pacx table exportMetadata](pacx-table-exportMetadata)
   - [pacx table print](pacx-table-print)
