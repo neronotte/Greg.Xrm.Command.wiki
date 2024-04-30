@@ -2,10 +2,11 @@
 
 ## Commands
 
-| Command                                                        | Description                                                                   |
-|----------------------------------------------------------------|-------------------------------------------------------------------------------|
-| [**pacx column create**](pacx-column-create)                   | Creates a new column on a given Dataverse table                               |
-| [**pacx column delete**](pacx-column-delete)                   | Deletes a column from a given Dataverse table.                                |
-| [**pacx column exportMetadata**](pacx-column-exportMetadata)   | Exports the metadata definition of a given column (for documentation purpose) |
-| [**pacx column getDependencies**](pacx-column-getDependencies) | Retrieves the list of solution components that depend from a given column     |
+| Command                                                        | Description                                                                                                                                                                                                |
+|----------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [**pacx column create**](pacx-column-create)                   | Creates a new column on a given Dataverse table                                                                                                                                                            |
+| [**pacx column delete**](pacx-column-delete)                   | Deletes a column from a given Dataverse table.                                                                                                                                                             |
+| [**pacx column exportMetadata**](pacx-column-exportMetadata)   | Exports the metadata definition of a given column (for documentation purpose)                                                                                                                              |
+| [**pacx column getDependencies**](pacx-column-getDependencies) | Retrieves the list of solution components that depend from a given column                                                                                                                                  |
+| [**pacx column seed**](pacx-column-seed)                       | Sets the seed for a given column. Is a proxy for [SetAutoNumberSeed Action](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/reference/setautonumberseed?view=dataverse-latest) |
 
