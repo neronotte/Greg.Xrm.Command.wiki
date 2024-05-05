@@ -1,5 +1,21 @@
 ﻿List settings defined for the current environment
 
+## Usage
+
+The current command will list all the settings in a given solution, or in the current environment.
+It can output the settings value to console in a tabular format (´-fmt Text´), to console and/or file in JSON format (´-fmt Json´) or in an excel file (´-fmt Excel´).
+
+**Easter egg**: if you put the {version} token in the output file name, it will be replaced by the current timestamp. E.g.
+
+```
+pacx settings list -fmt Excel -out settings_{version}.xlsx
+```
+
+
+Will generate an Excel file named ´settings_2024.05.05.12.34.56.xlsx´.
+
+In both Excel and Json format, the output is deterministic: settings are sorted by name, and the values_per_app are sorted by app name. This means that the output structure will remain fixed, to improve versioning and simplify comparison between different environments.
+
 ## Arguments
 
 | Long Name  | Short Name | Required? | Description                                                                                                                                                                                                      | Default value | Valid values      |
