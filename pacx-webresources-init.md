@@ -30,38 +30,38 @@ In both cases, a remote solution must be present and set as default solution for
 Initialize the current folder from scratch, taking the publisher from the default solution set on the current environment:
 
 ```Powershell
-xrm webresources init
-xrm ws init
+pacx webresources init
+pacx wr init
 ```
 Initialize the .\webresources subfolder from scratch, taking the publisher from the default solution set on the current environment:
 
 ```Powershell
-xrm webresources init --folder .\webresources
-xrm ws init -f .\webresources
+pacx webresources init --folder .\webresources
+pacx wr init -f .\webresources
 ```
 Initialize the current folder from the remote solution set as default for the current environment:
 
 ```Powershell
-xrm webresources init --remote
-xrm ws init -r
+pacx webresources init --remote
+pacx wr init -r
 ```
 Initialize the current folder from the specified remote solution:
 
 ```Powershell
-xrm webresources init --remote --solution my_solution
-xrm ws init -r -s my_solution
+pacx webresources init --remote --solution my_solution
+pacx wr init -r -s my_solution
 ```
 Initialize the .\webresources folder from the remote solution set as default for the current environment:
 
 ```Powershell
-xrm webresources init --remote --folder .\webresources
-xrm ws init -r -f .\webresources
+pacx webresources init --remote --folder .\webresources
+pacx wr init -r -f .\webresources
 ```
 Initialize the .\webresources folder from the specified remote solution:
 
 ```Powershell
-xrm webresources init --remote --solution my_solution --folder .\webresources
-xrm ws init -r -s my_solution -f .\webresources
+pacx webresources init --remote --solution my_solution --folder .\webresources
+pacx wr init -r -s my_solution -f .\webresources
 ```
 ## Arguments
 
