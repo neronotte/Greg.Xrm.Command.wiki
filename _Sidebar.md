@@ -56,3 +56,4 @@
   - [pacx webresources create](pacx-webresources-create)
     - [pacx webresources create js](pacx-webresources-create-js)
   - [pacx webresources init](pacx-webresources-init)
+  - [pacx webresources push](pacx-webresources-push)
