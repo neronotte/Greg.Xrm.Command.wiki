@@ -2,9 +2,9 @@
 
 ## Command Groups
 
-| Command Group                                            | Description                                                                             |
-|----------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| [**pacx webresources create**](pacx-webresources-create) | (Preview) Commands that can be used to create webresource files starting from templates |
+| Command Group                                    | Description |
+|--------------------------------------------------|-------------|
+| [**pacx webresources js**](pacx-webresources-js) |             |
 
 ## Commands
 
