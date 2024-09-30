@@ -5,7 +5,7 @@
 ```Console
 pacx wr js create
 pacx wr create js
-pacx wr create js
+pacx webresources create js
 ```
 ## Arguments
 
