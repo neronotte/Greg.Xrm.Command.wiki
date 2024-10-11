@@ -8,6 +8,7 @@ PACX is a command line tool to interact with Dynamics 365 and Power Platform env
 |------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
 | [**pacx auth**](pacx-auth)                     | Manage how you authenticate to Dataverse environments                                                                                       |
 | [**pacx column**](pacx-column)                 | Execute manipulations on Dataverse columns                                                                                                  |
+| [**pacx forms**](pacx-forms)                   | Commands to streamline form manipulation                                                                                                    |
 | [**pacx history**](pacx-history)               | Provides access to the command history                                                                                                      |
 | [**pacx plugin**](pacx-plugin)                 | Allows adding, listing, updating and removing PACX plugins                                                                                  |
 | [**pacx rel**](pacx-rel)                       | Executes operations on Dataverse relationships between tables                                                                               |
