@@ -137,7 +137,7 @@ public class DoSomethingCommandExecutor : ICommandExecutor<DoSomethingCommand>
     private readonly IOutput output;
     private readonly IOrganizationServiceRepository organizationServiceRepository;
 
-    public DeleteCommandExecutor(
+    public DoSomethingCommandExecutor(
         IOutput output, 
         IOrganizationServiceRepository organizationServiceRepository)
     {
