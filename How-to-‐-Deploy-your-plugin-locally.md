@@ -18,7 +18,7 @@ Within that subfolder you have to store the plugin dll and all its external depe
 2) Access the folder containing the outputs of the build process (in my example, `C:\Sources\Plugins\MyFirstPacxPlugin\MyFirstPacxPlugin\bin\Debug\net8.0`)
 3) Copy that folder
 4) Access `C:\Users\<username>\AppData\Local\Greg.Xrm.Command\Plugins` (create it if it's not there)
-5) Paste the net7.0 folder you copied in step 3
+5) Paste the net8.0 folder you copied in step 3
 6) Rename the folder you pasted equal to the name of the plugin dll (without extension). In our case `MyFirstPacxPlugin`
 
 This is the expected output
