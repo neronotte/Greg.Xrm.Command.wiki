@@ -61,3 +61,4 @@
     - [pacx webresources js resetTemplate](pacx-webresources-js-resetTemplate)
     - [pacx webresources js setTemplate](pacx-webresources-js-setTemplate)
   - [pacx webresources push](pacx-webresources-push)
+  - [pacx webresources setEnvImage](pacx-webresources-setEnvImage)
