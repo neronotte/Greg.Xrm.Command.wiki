@@ -4,7 +4,9 @@
 
 ```Console
 pacx wr apply icons
+pacx wr applyIcons
 pacx wr apply-icons
+pacx wr iconize
 ```
 ## Usage
 
