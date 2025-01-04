@@ -33,6 +33,74 @@ Starting from `v1.2024.1.115` PACX is able to detect and run external plugins. T
 
 > PACX will terminate when the command ends, thus remember to put a breakpoint in your code to stop the debugger, otherwise the pacx window will disappear making harder to check what's going on.
 
+### 🤔 My plugin has an external package dependency, and on start it gives me the error "cannot load XXX". What should I do?
+
+It may happen because by default assembly dependencies in .Net Core projects are not copied automatically in the `bin/debug` or `bin/relase` folder. To make it work you can follow the [Microsoft guidelines described here](https://learn.microsoft.com/en-us/dotnet/core/tutorials/creating-app-with-plugin-support#simple-plugin-with-no-dependencies):
+
+1. Open your _MyFirstPacxPlugin.csproj_ in edit mode. It should be similar to the following
+
+```XML
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<RootNamespace>MyFirstPacxPlugin</RootNamespace>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+	</PropertyGroup>
+
+
+	<ItemGroup>
+		<PackageReference Include="Greg.Xrm.Command.Interfaces" Version="1.1.1" />
+		<PackageReference Include="EXTERNAL LIBRARY" Version="VERSION" />
+	</ItemGroup>
+
+</Project>
+```
+
+2. At the end of the `PropertyGroup` containing the `RootNamespace` node, add 
+
+```XML
+<EnableDynamicLoading>true</EnableDynamicLoading>
+```
+
+3. Moreover, locate the package reference to `Greg.Xrm.Command.Interfaces` and add the following subnode
+
+```XML
+<PackageReference Include="Greg.Xrm.Command.Interfaces" Version="1.1.1">
+    <ExcludeAssets>runtime</ExcludeAssets>
+</PackageReference>
+```
+
+4. Your final _MyFirstPacxPlugin.csproj_ file should look like this
+
+```XML
+<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<RootNamespace>MyFirstPacxPlugin</RootNamespace>
+		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+		<EnableDynamicLoading>true</EnableDynamicLoading>
+	</PropertyGroup>
+
+
+	<ItemGroup>
+		<PackageReference Include="Greg.Xrm.Command.Interfaces" Version="1.1.1">
+			<ExcludeAssets>runtime</ExcludeAssets>
+		</PackageReference>
+		<PackageReference Include="EXTERNAL LIBRARY" Version="VERSION" />
+	</ItemGroup>
+
+</Project>
+```
+
+5. Save the file.
+6. Now you should be able to hit F5 and debug the plugin properly
+
 ### What's next?
 
 Now let's take a look on [how to deploy your plugin locally](How-to-‐-Deploy-your-plugin-locally) for day-by-day use.
