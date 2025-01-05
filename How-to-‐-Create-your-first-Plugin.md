@@ -224,3 +224,6 @@ namespace MyFirstPacxPlugin
 ```
 
 Now you are ready to [debug your first plugin](How-to-‐-Debug-your-first-plugin)!
+
+## Index
+[Back to the index](Plugins-for-PACX)
