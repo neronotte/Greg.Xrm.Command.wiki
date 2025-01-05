@@ -105,3 +105,6 @@ It may happen because by default assembly dependencies in .Net Core projects are
 ### What's next?
 
 Now let's take a look on [how to deploy your plugin locally](How-to-‐-Deploy-your-plugin-locally) for day-by-day use.
+
+## Index
+[Back to the index](Plugins-for-PACX)
