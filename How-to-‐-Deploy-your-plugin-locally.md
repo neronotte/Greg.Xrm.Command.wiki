@@ -28,3 +28,6 @@ This is the expected output
 If you open a console and run `pacx`, you'll see your plugin commands being automatically loaded and displayed in the help window.
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/f60a7032-b56c-440f-9fd7-e6b8388772af)
+
+## Index
+[Back to the index](Plugins-for-PACX)
