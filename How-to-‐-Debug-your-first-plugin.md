@@ -99,7 +99,8 @@ It may happen because by default assembly dependencies in .Net Core projects are
 ```
 
 5. Save the file.
-6. Now you should be able to hit F5 and debug the plugin properly
+6. Rebuild the project. If you access now your `bin\debug` or `bin\release` folder you'll see a lot more DLLs in there.
+7. Hit F5, and enjoy debugging 😉
 
 ### What's next?
 
