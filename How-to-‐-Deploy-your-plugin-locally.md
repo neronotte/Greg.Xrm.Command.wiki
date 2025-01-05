@@ -29,5 +29,7 @@ If you open a console and run `pacx`, you'll see your plugin commands being auto
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/f60a7032-b56c-440f-9fd7-e6b8388772af)
 
+If the plugin you've build is worth of being shared with the community, [follow the last tutorial of the serie](How-to-‐-Make-your-plugin-available-to-the-community)!
+
 ## Index
 [Back to the index](Plugins-for-PACX)
