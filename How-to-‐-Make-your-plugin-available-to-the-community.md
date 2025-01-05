@@ -47,3 +47,5 @@ pacx plugin install --name MyFirstPacxPlugin
 
 No more excuses... start creating plugins! 🚀
 
+## Index
+[Back to the index](Plugins-for-PACX)
