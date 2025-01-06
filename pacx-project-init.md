@@ -7,7 +7,7 @@
 By default PACX commands execute in a global context.
 The authentication profile to be used to connect to a Dataverse instance, or the solution to work with, are defined in a global PACX settings file.
 
-This approach is mutuated from PAC CLI, and it's really helpful when scripting, because you can autenticate once, define once the solution to work with, and all the subsequent commands will hinherit that configuration.
+It's the same approach used by PAC CLI, and it's really helpful when scripting, because you can autenticate once, define once the solution to work with, and all the subsequent commands will hinherit that configuration.
 
 Sometimes, however, it may became cumbersome when working on multiple projects, or when working with a segmented solution approach on a given project, because it requires you to switch configuration often.
 
