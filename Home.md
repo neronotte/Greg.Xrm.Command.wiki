@@ -17,5 +17,6 @@ PACX is a command line tool to interact with Dynamics 365 and Power Platform env
 | [**pacx solution**](pacx-solution)             | Manages how you work with Dataverse solutions                                                                                               |
 | [**pacx table**](pacx-table)                   | Execute manipulations on Dataverse tables                                                                                                   |
 | [**pacx unifiedrouting**](pacx-unifiedrouting) | Execute manipulations on unified routing settings                                                                                           |
+| [**pacx view**](pacx-view)                     | Execute manipulations on Dataverse views                                                                                                    |
 | [**pacx webresources**](pacx-webresources)     | Commands to work with webresources                                                                                                          |
 
