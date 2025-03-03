@@ -87,11 +87,36 @@ pacx webresources push -np
 ```
 > **PLEASE NOTE**: by default, all files with *.data.xml extensions are excluded from the upload, because it is assumed that those file may come from a `pac solution clone` command (or similar).
 
+### Push web resource project references
+
+If you have set some webresources as references for the current webresource project (via `pacx webresources addReference`, you can use the `--reference` (or `-r`) option to include them in the deployment. The following example:
+
+```Powershell
+pacx webresources push --reference all
+```
+
+Pushes all the webresources in the current folder, **plus** all the web resources set as references in the current web resource project.
+
+If you want to push only the webresources that are set as references, but not the ones in the current folder, you can use the following command:
+
+```Powershell
+pacx webresources push --reference only
+```
+
+If you want to push not all, but just one or more specific webresources set as references, you can use:
+
+```Powershell
+pacx webresources push --reference "webresource1_name,webresource2_name"
+```
+
+Where `webresourceX_name` is the unique name of the webresource once deployed, as set in the `--target` argument of `pacx webresources addReference` command.
+
 ## Arguments
 
 | Long Name    | Short Name | Required? | Description                                                                                                                                                  | Default value | Valid values |
 |--------------|------------|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------|
 | `path`       | `p`        | N         | The path to the folder containing the webresources to deploy, or to a specific webresource file to deploy. If not provided, the current folder will be used. | -             | String       |
+| `reference`  | `r`        | N         | Indicates if it should also push the webresources set as project reference. See wiki for additional details.                                                 | -             | String       |
 | `no-publish` | `np`       | N         | Indicates that the webresources should be published after the deployment                                                                                     | `False`       | true, false  |
 | `no-action`  | `nop`      | N         | If specified, the command will not perform any action, but it will show what it would do.                                                                    | `False`       | true, false  |
 | `solution`   | `s`        | N         | The name of the solution that will contain the WebResources. If empty, the default solution for the current environment is used as default                   | -             | String       |

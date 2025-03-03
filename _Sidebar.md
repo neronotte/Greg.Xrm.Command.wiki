@@ -69,6 +69,7 @@
   - [pacx view rename](pacx-view-rename)
   - [pacx view replicate](pacx-view-replicate)
 - [pacx webresources](pacx-webresources)
+  - [pacx webresources addReference](pacx-webresources-addReference)
   - [pacx webresources applyIcons](pacx-webresources-applyIcons)
   - [pacx webresources init](pacx-webresources-init)
   - [pacx webresources js](pacx-webresources-js)
