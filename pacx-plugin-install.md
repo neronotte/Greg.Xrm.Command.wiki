@@ -28,8 +28,10 @@ pacx plugin install -f "C:\path\MyPlugin.1.0.0.nupkg"
 
 ## Arguments
 
-| Long Name | Short Name | Required? | Description                                                                                                    | Default value | Valid values |
-|-----------|------------|-----------|----------------------------------------------------------------------------------------------------------------|---------------|--------------|
-| `name`    | `n`        | N         | To install from NuGet. The unique name of the NuGet package containing the plugin to install.                  | -             | String       |
-| `version` | `v`        | N         | To install from NuGet. Allows to explicit select the version of the plugin to install.                         | -             | String       |
-| `file`    | `f`        | N         | To install from a local file. The full path + file name of the nuget package containing the plugin to install. | -             | String       |
+| Long Name             | Short Name | Required? | Description                                                                                                    | Default value | Valid values |
+|-----------------------|------------|-----------|----------------------------------------------------------------------------------------------------------------|---------------|--------------|
+| `name`                | `n`        | N         | To install from NuGet. The unique name of the NuGet package containing the plugin to install.                  | -             | String       |
+| `version`             | `v`        | N         | To install from NuGet. Allows to explicit select the version of the plugin to install.                         | -             | String       |
+| `source`              | `s`        | N         | To install from other NuGet feed. Allows to explicit select the version of the plugin to install.              | -             | String       |
+| `personalaccesstoken` | `pat`      | N         | Personal Access Token to authenticate to private NuGet feeds.                                                  | -             | String       |
+| `file`                | `f`        | N         | To install from a local file. The full path + file name of the nuget package containing the plugin to install. | -             | String       |
