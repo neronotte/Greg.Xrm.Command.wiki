@@ -14,5 +14,6 @@
 | [**pacx solution delete**](pacx-solution-delete)                     | Deletes a solution from the current Dataverse environment                                                           |
 | [**pacx solution getDefault**](pacx-solution-getDefault)             | Gets the default solution for the current environment, if it has been set via `solution setDefault`                 |
 | [**pacx solution getPublisherList**](pacx-solution-getPublisherList) | Lists the available publishers in current Dataverse environment. It displays unique name, friendly name and prefix. |
+| [**pacx solution list**](pacx-solution-list)                         | Lists all solutions in the current environment.                                                                     |
 | [**pacx solution setDefault**](pacx-solution-setDefault)             | Sets the default solution for the current environment                                                               |
 
