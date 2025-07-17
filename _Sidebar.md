@@ -37,6 +37,8 @@
     - [pacx rel poly add](pacx-rel-poly-add)
     - [pacx rel poly create](pacx-rel-poly-create)
     - [pacx rel poly remove](pacx-rel-poly-remove)
+- [pacx ribbon](pacx-ribbon)
+  - [pacx ribbon get](pacx-ribbon-get)
 - [pacx settings](pacx-settings)
   - [pacx settings create](pacx-settings-create)
   - [pacx settings export](pacx-settings-export)
