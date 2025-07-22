@@ -5,6 +5,7 @@
 ```Console
 pacx table defmig
 ```
+
 ## Usage
 
 This command comes handy when you need to define the strategy to migrate data on a set of tables that are strictly tied together in a complex relationship graph.

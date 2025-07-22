@@ -6,6 +6,7 @@
 pacx settings list
 pacx settings ls
 ```
+
 ## Usage
 
 The current command will list all the settings in a given solution, or in the current environment.

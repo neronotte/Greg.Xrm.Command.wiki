@@ -8,6 +8,7 @@ pacx wr applyIcons
 pacx wr apply-icons
 pacx wr iconize
 ```
+
 ## Usage
 
 This command can be used to apply SVG icons to custom tables.

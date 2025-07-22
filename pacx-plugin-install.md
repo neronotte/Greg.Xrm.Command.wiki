@@ -6,6 +6,7 @@
 pacx plugin add
 pacx plugin get
 ```
+
 ## Usage
 
 You can install a plugin from NuGet, or from a local .nupkg file.

@@ -7,6 +7,7 @@ pacx wr js create
 pacx wr create js
 pacx webresources create js
 ```
+
 ## Arguments
 
 | Long Name   | Short Name | Required? | Description                                                                                                                                                                       | Default value | Valid values        |

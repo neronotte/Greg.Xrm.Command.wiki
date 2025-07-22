@@ -5,6 +5,7 @@
 ```Console
 pacx script table
 ```
+
 ## Arguments
 
 | Long Name      | Short Name | Required? | Description                                                                                             | Default value | Valid values |

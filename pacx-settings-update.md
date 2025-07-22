@@ -6,6 +6,7 @@
 pacx settings update
 pacx update-setting
 ```
+
 ## Arguments
 
 | Long Name      | Short Name | Required? | Description                                                                                                                                                                          | Default value | Valid values           |

@@ -6,6 +6,7 @@
 pacx get-history
 pacx get history
 ```
+
 ## Arguments
 
 | Long Name | Short Name | Required? | Description                                                                             | Default value | Valid values |

@@ -9,6 +9,7 @@ pacx uninstall plugin
 pacx delete plugin
 pacx remove plugin
 ```
+
 ## Arguments
 
 | Long Name | Short Name | Required? | Description                                                              | Default value | Valid values |

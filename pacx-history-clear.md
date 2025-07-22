@@ -6,3 +6,4 @@
 pacx clear-history
 pacx clear history
 ```
+

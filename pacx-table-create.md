@@ -5,6 +5,7 @@
 ```Console
 pacx create table
 ```
+
 ## Usage
 
 This command can be used to create a new table specifying a minimun set of information. You can simply type

@@ -7,6 +7,7 @@ pacx settings setValue
 pacx setting set
 pacx setting setValue
 ```
+
 ## Usage
 
 This command can be used to set the value of a setting in the current environment, in both app or environment (organization) level. It is a proxy for [SaveSettingValue action](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/reference/savesettingvalue?view=dataverse-latest).

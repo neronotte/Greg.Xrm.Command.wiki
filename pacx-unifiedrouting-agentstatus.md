@@ -5,6 +5,7 @@
 ```Console
 pacx ur status
 ```
+
 ## Usage
 
 ## Arguments

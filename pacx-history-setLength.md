@@ -6,6 +6,7 @@
 pacx history set-length
 pacx history len
 ```
+
 ## Arguments
 
 | Long Name | Short Name | Required? | Description                                        | Default value | Valid values |

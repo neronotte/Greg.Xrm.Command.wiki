@@ -6,6 +6,7 @@
 pacx column getdeps
 pacx column get-dependencies
 ```
+
 ## Arguments
 
 | Long Name   | Short Name | Required? | Description                                                                  | Default value | Valid values |

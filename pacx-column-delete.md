@@ -5,6 +5,7 @@
 ```Console
 pacx delete column
 ```
+
 ## Arguments
 
 | Long Name    | Short Name | Required? | Description                                                                                               | Default value | Valid values |

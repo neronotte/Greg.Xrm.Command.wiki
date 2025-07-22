@@ -5,6 +5,7 @@
 ```Console
 pacx wr init
 ```
+
 ## Usage
 
 This command can be used to set-up the folder that will contain the WebResources used by your solution.

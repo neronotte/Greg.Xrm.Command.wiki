@@ -7,6 +7,7 @@ pacx rel poli create
 pacx rel create poly
 pacx rel create poli
 ```
+
 ## Usage
 
 This command allows to easily create polymorphic relationships between Dataverse tables, a feature that is **not yet available via UI**, but it's fully supported via API.

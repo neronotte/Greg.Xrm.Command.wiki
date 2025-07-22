@@ -6,6 +6,7 @@
 pacx wr js setTemplate
 pacx wr setTemplate js
 ```
+
 ## Usage
 
 This command can be used to override the default templates used to create JS WebResources via `pacx webresources js create`.

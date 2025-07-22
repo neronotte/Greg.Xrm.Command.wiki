@@ -9,6 +9,7 @@ pacx settings new
 pacx create-setting
 pacx new-setting
 ```
+
 ## Usage
 
 Creates a new setting in the current environment. The bare minimum information to provide is the display name of the setting

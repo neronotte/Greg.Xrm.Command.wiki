@@ -9,6 +9,7 @@ pacx wr setEnvImage
 pacx wr setLogo
 pacx wr setOrgImage
 ```
+
 ## Usage
 
 The aim of the current command is to streamline the process of setting the logo that is shown in the of the title bar of each model driven app that is present in a given environment.

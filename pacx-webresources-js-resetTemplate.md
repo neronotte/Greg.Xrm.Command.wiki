@@ -6,6 +6,7 @@
 pacx wr js resetTemplate
 pacx wr resetTemplate js
 ```
+
 ## Usage
 
 This command can be used whenever you have overridden the default templates used to create JS WebResources via `pacx webresources js setTemplate` and you want to restore the default templates shipped by PACX. The command will restore the default templates for the specified type.
