@@ -9,7 +9,7 @@ If requested, the generated CSV file will contain only the statecode and statusc
 Example usage:
 
 ```PowerShell
-pacx script table --tableName "account" --customPrefixs "custom_" --output "C:/output" --pacxScriptName "myscript.ps1" --stateFieldsDefinitionName "state-fields.csv" --withStateFieldsDefinition true
+pacx script table --tableName "custom_mytable" --customPrefixs "custom_" --output "C:/output" --scriptFileName "myscript.ps1" --stateFileName "state-fields.csv" --includeStateFields
 ```
 
 ## Arguments
