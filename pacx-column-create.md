@@ -185,6 +185,17 @@ pacx column create --type Picklist -t tableName -n columnName --options "Tag1,Ta
 pacx column create --type Picklist -t tableName -n columnName --globalOptionSetName existing_global_optionset
 ```
 
+You can also specify a default value for the picklist using the `--defaultValue` option. You can provide either the label or the value of the option (labels are matched first).
+
+```Powershell
+# Create picklist with default value by label
+pacx column create --type Picklist -t tableName -n columnName --options "Red:100000000,Green:100000001,Blue:100000002" --defaultValue Green
+# Create picklist with default value by value
+pacx column create --type Picklist -t tableName -n columnName --options "Red,Green,Blue" --defaultValue 100000001 # Green
+pacx column create --type Picklist -t tableName -n columnName --options "Red:100000000,Green:100000001,Blue:100000002" --defaultValue 100000001
+
+```
+
 ### DateTime column
 
 ```Powershell
@@ -235,3 +246,4 @@ pacx column create --type DateTime -t tableName -n columnName --dateTimeBehavior
 | `dateTimeFormat`      | `dtf`      | N         | For DateTime type columns indicates the DateTimeFormat of the column.                                                                                                                                                                                                                    | `DateAndTime` | DateOnly, DateAndTime                                                                         |
 | `trueLabel`           | `tl`       | N         | For Boolean type columns that represents the Label to be associated to the "True" value.                                                                                                                                                                                                 | `True`        | String                                                                                        |
 | `falseLabel`          | `fl`       | N         | For  Boolean type columns that represents the Label to be associated to the "False" value.                                                                                                                                                                                               | `False`       | String                                                                                        |
+| `defaultValue`        | `dv`       | N         | For Picklist type columns indicates the default value for the column. You can provide the name or the value. If not provided, is automatically evaluated by the system.                                                                                                                  | -             | String                                                                                        |
