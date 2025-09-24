@@ -6,6 +6,29 @@
 pacx key add
 ```
 
+## Usage
+
+You can use both forms: 
+
+```Powershell
+
+pacx key create --table account --columns accountnumber,telephone1
+pacx key add --table account --columns accountnumber,telephone1
+```
+
+If you don't specify a **display name**, it will be inferred automatically using the following convention: `<table logical name> + '_key'`
+
+If you don't specify a **schema name**, it will be inferred automatically using the following convention: `<publisher prefix> + '_' + <display name all lowercase without spaces and special characters>`
+If the table schema name already starts with the publisher prefix, it won't be duplicated. E.g.:
+
+```Powershell
+
+pacx key create --table account ...        # -->  DisplayName: account_key, Schema Name: new_account_key
+pacx key create --table new_something ...  # -->  DisplayName: new_something_key, Schema Name: new_something_key
+```
+
+You can specify the unique name of the solution where the key will be created. If not provided, the default solution will be used.
+
 ## Arguments
 
 | Long Name    | Short Name | Required? | Description                                                                                                                                                                                               | Default value | Valid values |
