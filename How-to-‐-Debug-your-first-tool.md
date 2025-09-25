@@ -1,12 +1,12 @@
 ## Introduction
 
-In our [previous article](How-to-‐-Create-your-first-Plugin) we created our first Plugin for PACX. Now it's time to test and debug it.
+In our [previous article](How-to-‐-Create-your-first-Tool) we created our first Tool for PACX. Now it's time to test and debug it.
 
 ## Create a new launch profile
 
-Starting from `v1.2024.1.115` PACX is able to detect and run external plugins. To test and debug your own plugin you need to instruct PACX to load it, and VS to attach the debugger to the running process. You can do it creating a new Launch Profile in Visual Studio.
+Starting from `v1.2024.1.115` PACX is able to detect and run external tools. To test and debug your own tool you need to instruct PACX to load it, and VS to attach the debugger to the running process. You can do it creating a new Launch Profile in Visual Studio.
 
-1) On the Visual Studio **Run selector** command bar button, click on **\<plugin name\> Debug Properties**
+1) On the Visual Studio **Run selector** command bar button, click on **\<tool name\> Debug Properties**
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/9bd25638-7fcd-4e33-8f26-4987c5975274)
 
@@ -18,12 +18,12 @@ Starting from `v1.2024.1.115` PACX is able to detect and run external plugins. T
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/8e308b69-92b5-455f-add1-54ea1d37b0c7)
 
-4) Using the command line arguments, you must indicate to pacx to load your own plugin, and execute the command you want to debug. You can do it specifying the following option `--plugin <full path of the compiled plugin executable>`.
+4) Using the command line arguments, you must indicate to pacx to load your own tool, and execute the command you want to debug. You can do it specifying the following option `--tool <full path of the compiled tool executable>`.
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/6fb34fb5-7384-498b-a223-0b77b45bb54d)
 
 5) You can now close the current window.
-6) To run your plugin, on the run selector peek the newly created profile
+6) To run your tool, on the run selector peek the newly created profile
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/a76a2409-716e-4f72-83bc-6a1516cef5db)
 
@@ -33,11 +33,11 @@ Starting from `v1.2024.1.115` PACX is able to detect and run external plugins. T
 
 > PACX will terminate when the command ends, thus remember to put a breakpoint in your code to stop the debugger, otherwise the pacx window will disappear making harder to check what's going on.
 
-### 🤔 My plugin has an external package dependency, and on start it gives me the error "cannot load XXX". What should I do?
+### 🤔 My tool has an external package dependency, and on start it gives me the error "cannot load XXX". What should I do?
 
 It may happen because by default assembly dependencies in .Net Core projects are not copied automatically in the `bin/debug` or `bin/relase` folder. To make it work you can follow the [Microsoft guidelines described here](https://learn.microsoft.com/en-us/dotnet/core/tutorials/creating-app-with-plugin-support#simple-plugin-with-no-dependencies):
 
-1. Open your _MyFirstPacxPlugin.csproj_ in edit mode. It should be similar to the following
+1. Open your _MyFirstPacxTool.csproj_ in edit mode. It should be similar to the following
 
 ```XML
 <Project Sdk="Microsoft.NET.Sdk">
@@ -46,7 +46,7 @@ It may happen because by default assembly dependencies in .Net Core projects are
 		<TargetFramework>net8.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<RootNamespace>MyFirstPacxPlugin</RootNamespace>
+		<RootNamespace>MyFirstPacxTool</RootNamespace>
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
 	</PropertyGroup>
 
@@ -73,7 +73,7 @@ It may happen because by default assembly dependencies in .Net Core projects are
 </PackageReference>
 ```
 
-4. Your final _MyFirstPacxPlugin.csproj_ file should look like this
+4. Your final _MyFirstPacxTool.csproj_ file should look like this
 
 ```XML
 <Project Sdk="Microsoft.NET.Sdk">
@@ -82,7 +82,7 @@ It may happen because by default assembly dependencies in .Net Core projects are
 		<TargetFramework>net8.0</TargetFramework>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<Nullable>enable</Nullable>
-		<RootNamespace>MyFirstPacxPlugin</RootNamespace>
+		<RootNamespace>MyFirstPacxTool</RootNamespace>
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
 		<EnableDynamicLoading>true</EnableDynamicLoading>
 	</PropertyGroup>
@@ -104,7 +104,7 @@ It may happen because by default assembly dependencies in .Net Core projects are
 
 ### What's next?
 
-Now let's take a look on [how to deploy your plugin locally](How-to-‐-Deploy-your-plugin-locally) for day-by-day use.
+Now let's take a look on [how to deploy your tool locally](How-to-‐-Deploy-your-tool-locally) for day-by-day use.
 
 ## Index
-[Back to the index](Plugins-for-PACX)
+[Back to the index](Tools-for-PACX)
