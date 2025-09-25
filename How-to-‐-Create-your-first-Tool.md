@@ -1,10 +1,10 @@
 ## Introduction
 
-A Plugin is basically a .NET DLL containing commands that PACX will discover, load and execute at runtime.
+A Tool is basically a .NET DLL containing commands that PACX will discover, load and execute at runtime.
 
-Creating a new plugin is quite straightforward, just follow the steps described below.
+Creating a new tool is quite straightforward, just follow the steps described below.
 
-## Plugin project setup
+## Tool project setup
 
 1) Open Visual Studio (2022) and select **Create a new project**
 
@@ -14,7 +14,7 @@ Creating a new plugin is quite straightforward, just follow the steps described 
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/42242dd3-887a-4fb3-a0f6-03c691aefd3b)
 
-3) Choose the name and the location where to store the plugin project, then click **Next**
+3) Choose the name and the location where to store the tool project, then click **Next**
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/e97cc4f9-af14-488a-969c-6fcc52b086de)
 
@@ -22,7 +22,7 @@ Creating a new plugin is quite straightforward, just follow the steps described 
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/f9545d46-39ba-4cff-82d4-8f9743b47c36)
 
-5) The plugin project will be created, as usual with the sample **Class1**
+5) The tool project will be created, as usual with the sample **Class1**
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/685f977e-c72b-4c21-944b-e02174f56e06)
 
@@ -38,7 +38,7 @@ Creating a new plugin is quite straightforward, just follow the steps described 
 
 ## Create a new command
 
-The steps required to create a new command are the same described in the [How to contribute](How-to-contribute) wiki, except that you are free to place the command class anywhere in your plugin project.
+The steps required to create a new command are the same described in the [How to contribute](How-to-contribute) wiki, except that you are free to place the command class anywhere in your tool project.
 
 ### The command class
 
@@ -194,7 +194,7 @@ using Greg.Xrm.Command;
 using Greg.Xrm.Command.Services.Output;
 using System.ComponentModel.DataAnnotations;
 
-namespace MyFirstPacxPlugin
+namespace MyFirstPacxTool
 {
     [Command("hello")]
     public class HelloWorldCommand
@@ -223,7 +223,7 @@ namespace MyFirstPacxPlugin
 
 ```
 
-Now you are ready to [debug your first plugin](How-to-‐-Debug-your-first-plugin)!
+Now you are ready to [debug your first tool](How-to-‐-Debug-your-first-tool)!
 
 ## Index
-[Back to the index](Plugins-for-PACX)
+[Back to the index](Tools-for-PACX)
