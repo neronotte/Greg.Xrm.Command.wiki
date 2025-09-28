@@ -1,10 +1,15 @@
-﻿Allows adding, listing, updating and removing PACX plugins
+﻿Lightweight, command-line based, PluginRegistrationTool
+
+## Command Groups
+
+| Command Group                            | Description |
+|------------------------------------------|-------------|
+| [**pacx plugin step**](pacx-plugin-step) |             |
 
 ## Commands
 
-| Command                                            | Description                        |
-|----------------------------------------------------|------------------------------------|
-| [**pacx plugin install**](pacx-plugin-install)     | Installs or updates a PACX plugin. |
-| [**pacx plugin list**](pacx-plugin-list)           | Lists all the installed plugins.   |
-| [**pacx plugin uninstall**](pacx-plugin-uninstall) | Uninstalls a PACX plugin.          |
+| Command                                  | Description                                                                            |
+|------------------------------------------|----------------------------------------------------------------------------------------|
+| [**pacx plugin list**](pacx-plugin-list) | Lists plugin steps associated with a plugin assembly, plugin type, table, or solution. |
+| [**pacx plugin push**](pacx-plugin-push) | Push plugins packages or plugin assemblies into a Dataverse instance.                  |
 
