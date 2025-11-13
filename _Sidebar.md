@@ -107,8 +107,5 @@
   - [pacx webresources setEnvImage](pacx-webresources-setEnvImage)
 - [pacx workflow](pacx-workflow)
   - [pacx workflow activate](pacx-workflow-activate)
-    - [pacx workflow activate Activates one or more workflows (Power Automate Flow)](pacx-workflow-activate-Activates-one-or-more-workflows-(Power-Automate-Flow))
   - [pacx workflow deactivate](pacx-workflow-deactivate)
-    - [pacx workflow deactivate Deactivates one or more workflows (Power Automate Flow)](pacx-workflow-deactivate-Deactivates-one-or-more-workflows-(Power-Automate-Flow))
   - [pacx workflow list](pacx-workflow-list)
-    - [pacx workflow list Returns a list of workflows (Power Automate Flow)](pacx-workflow-list-Returns-a-list-of-workflows-(Power-Automate-Flow))
