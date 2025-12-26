@@ -26,10 +26,20 @@ This is the preferred method for users who want to connect via OAuth. It will au
 auth create -n MyProfile -env "https://contosotest.crm.dynamics.com"
 ```
 
+### Client ID / Secret
+
+This is the preferred method for non interactive authentications.
+
+```Powershell
+auth create -n MyProfile -env "https://contosotest.crm.dynamics.com" -id "1CF992AE-7203-4722-A53D-034D18C4593A"  -cs "REDACTED"
+```
+
 ## Arguments
 
-| Long Name     | Short Name | Required? | Description                                                                                                                                                                                         | Default value | Valid values |
-|---------------|------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------|
-| `name`        | `n`        | Y         | The name you want to give to this authentication profile (maximum 30 characters).                                                                                                                   | -             | String       |
-| `conn`        | `cs`       | N         | The [connection string](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/xrm-tooling/use-connection-strings-xrm-tooling-connect) that will be used to connect to the dataverse. | -             | String       |
-| `environment` | `env`      | N         | If you want to connect to your environment via OAuth, specify the environment URL here.                                                                                                             | -             | String       |
+| Long Name       | Short Name | Required? | Description                                                                                                                                                                                         | Default value | Valid values |
+|-----------------|------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------|
+| `name`          | `n`        | Y         | The name you want to give to this authentication profile (maximum 30 characters).                                                                                                                   | -             | String       |
+| `conn`          | `cs`       | N         | The [connection string](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/xrm-tooling/use-connection-strings-xrm-tooling-connect) that will be used to connect to the dataverse. | -             | String       |
+| `environment`   | `env`      | N         | If you want to connect to your environment via OAuth or Client ID / Secret, specify the environment URL here.                                                                                       | -             | String       |
+| `applicationId` | `id`       | N         | The Application ID (Client ID) to authenticate with when using Client ID/Secret.                                                                                                                    | -             | String       |
+| `clientSecret`  | `s`        | N         | The Client Secret to authenticate with when using Client ID/Secret.                                                                                                                                 | -             | String       |
