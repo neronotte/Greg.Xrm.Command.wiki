@@ -4,7 +4,7 @@
 
 | Command                                                                  | Description                                                       |
 |--------------------------------------------------------------------------|-------------------------------------------------------------------|
-| [**pacx view addPowerappGridControl**](pacx-view-addPowerappGridControl) | Adds a Power Apps grid control to a given view.                   |
+| [**pacx view addPowerappGridControl**](pacx-view-addPowerappGridControl) | (Preview) Adds a Power Apps grid control to a given view.         |
 | [**pacx view clone**](pacx-view-clone)                                   | Creates a copy of a given view.                                   |
 | [**pacx view delete**](pacx-view-delete)                                 | Deletes a given view                                              |
 | [**pacx view get**](pacx-view-get)                                       | Retrieves the definition (fetchxml and layoutxml) of a given view |

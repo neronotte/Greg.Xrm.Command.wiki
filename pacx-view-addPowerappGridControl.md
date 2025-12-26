@@ -1,4 +1,4 @@
-﻿Adds a Power Apps grid control to a given view.
+﻿(Preview) Adds a Power Apps grid control to a given view.
 
 ## Aliases
 
