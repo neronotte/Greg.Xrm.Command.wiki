@@ -12,6 +12,7 @@ PACX is a command line tool to interact with Dynamics 365 and Power Platform env
 | [**pacx history**](pacx-history)               | Provides access to the command history                                                                                                      |
 | [**pacx key**](pacx-key)                       | Execute manipulations on Dataverse keys                                                                                                     |
 | [**pacx optionset**](pacx-optionset)           | Manage global or local option sets (Picklists)                                                                                              |
+| [**pacx org**](pacx-org)                       | Manage organization settings                                                                                                                |
 | [**pacx plugin**](pacx-plugin)                 | Lightweight, command-line based, PluginRegistrationTool                                                                                     |
 | [**pacx project**](pacx-project)               | Commands to create and work with PACX projects.                                                                                             |
 | [**pacx publish**](pacx-publish)               | Commands to manage manual customization publishing                                                                                          |
