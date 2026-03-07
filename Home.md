@@ -6,6 +6,7 @@ PACX is a command line tool to interact with Dynamics 365 and Power Platform env
 
 | Command group                                  | Description                                                                                                                                 |
 |------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
+| [**pacx !config**](pacx-!config)               | PACX configurations                                                                                                                         |
 | [**pacx auth**](pacx-auth)                     | Manage how you authenticate to Dataverse environments                                                                                       |
 | [**pacx column**](pacx-column)                 | Execute manipulations on Dataverse columns                                                                                                  |
 | [**pacx forms**](pacx-forms)                   | Commands to streamline form manipulation                                                                                                    |
@@ -26,5 +27,5 @@ PACX is a command line tool to interact with Dynamics 365 and Power Platform env
 | [**pacx unifiedrouting**](pacx-unifiedrouting) | Execute manipulations on unified routing settings                                                                                           |
 | [**pacx view**](pacx-view)                     | Execute manipulations on Dataverse views                                                                                                    |
 | [**pacx webresources**](pacx-webresources)     | Commands to work with webresources                                                                                                          |
-| [**pacx workflow**](pacx-workflow)             |                                                                                                                                             |
+| [**pacx workflow**](pacx-workflow)             | Commands to work with worflows (Power Automate Flows or legacy ones)                                                                        |
 

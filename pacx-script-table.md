@@ -17,7 +17,7 @@ pacx script table --tableName "custom_mytable" --customPrefixs "custom_" --outpu
 | Long Name            | Short Name | Required? | Description                                                  | Default value               | Valid values |
 |----------------------|------------|-----------|--------------------------------------------------------------|-----------------------------|--------------|
 | `tableName`          | `tn`       | Y         | Logical name of the table.                                   | -                           | String       |
-| `customPrefixs`      | `cp`       | Y         | Comma-separated custom prefixes for entities and fields.     | -                           | String       |
+| `customPrefixes`     | `cp`       | Y         | Comma-separated custom prefixes for entities and fields.     | -                           | String       |
 | `output`             | `o`        | N         | Output directory for generated files.                        | -                           | String       |
 | `scriptFileName`     | `script`   | N         | Name for the generated PACX script file.                     | `pacx_datamodel_script.ps1` | String       |
 | `stateFileName`      | `state`    | N         | Name of the CSV file that will contain the state fields.     | `state-fields.csv`          | String       |

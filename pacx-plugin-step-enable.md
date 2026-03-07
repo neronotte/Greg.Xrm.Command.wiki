@@ -40,8 +40,8 @@ E.g. if the actual plugin type name is **Neronotte.MyProject.Plugins.Account_OnP
 
 | Long Name | Short Name | Required? | Description                                                                                                       | Default value | Valid values                               |
 |-----------|------------|-----------|-------------------------------------------------------------------------------------------------------------------|---------------|--------------------------------------------|
+| `id`      | `id`       | N         | The unique identifier of the plugin step to be removed.                                                           | -             | Guid                                       |
 | `class`   | `c`        | N         | Name of the plugin type that executes when the step is triggered.                                                 | -             | String                                     |
+| `table`   | `t`        | N         | Primary table for the step, e.g., account, contact. Leave empty for global messages (e.g. Recalculate).           | -             | String                                     |
 | `message` | `m`        | N         | Message that triggers the step, e.g., Create, Update, Delete.                                                     | -             | String                                     |
 | `stage`   | `st`       | N         | Pipeline stage when the step executes. Possible values: PreValidation (10), PreOperation (20), PostOperation (40) | -             | PreValidation, PreOperation, PostOperation |
-| `table`   | `t`        | N         | Primary table for the step, e.g., account, contact. Leave empty for global messages (e.g. Recalculate).           | -             | String                                     |
-| `id`      | `id`       | N         | The unique identifier of the plugin step to be removed.                                                           | -             | Guid                                       |

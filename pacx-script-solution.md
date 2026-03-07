@@ -21,4 +21,4 @@ pacx script solution --solutionNames "Solution1,Solution2" --customPrefixs "cust
 | `output`             | `o`        | N         | Output directory for generated files.                        | -                           | String       |
 | `scriptFileName`     | `script`   | N         | Name for the generated PACX script file.                     | `pacx_datamodel_script.ps1` | String       |
 | `stateFileName`      | `state`    | N         | Name of the CSV file that will contain the state fields.     | `state-fields.csv`          | String       |
-| `includeStateFields` | `i`        | N         | If true, exports the statecode and statuscode fields as CSV. | -                           | true, false  |
+| `includeStateFields` | `i`        | N         | If true, exports the statecode and statuscode fields as CSV. | `False`                     | true, false  |
