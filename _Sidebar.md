@@ -94,6 +94,7 @@
     - [pacx solution component list](pacx-solution-component-list)
   - [pacx solution create](pacx-solution-create)
   - [pacx solution delete](pacx-solution-delete)
+  - [pacx solution generateLateBoundConstants](pacx-solution-generateLateBoundConstants)
   - [pacx solution getDefault](pacx-solution-getDefault)
   - [pacx solution getPublisherList](pacx-solution-getPublisherList)
   - [pacx solution list](pacx-solution-list)
