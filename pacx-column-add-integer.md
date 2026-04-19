@@ -32,6 +32,5 @@ pacx column create --type Integer -t tableName -n columnName --intFormat Duratio
 | `min`           | `min`      | N         | For number type columns indicates the minimum value for the column.                       | -             | Double                                                 |
 | `max`           | `max`      | N         | For number type columns indicates the maximum value for the column.                       | -             | Double                                                 |
 | `intFormat`     | `if`       | N         | For whole number type columns indicates the integer format for the column.(default: None) | -             | None, Duration, TimeZone, Language, Locale             |
-| `imeMode`       | `ime`      | N         | Indicates the input method editor (IME) mode for the column.                              | `Disabled`    | Auto, Inactive, Active, Disabled                       |
 | `audit`         | `a`        | N         | Indicates whether the attribute is enabled for auditing (default: true).                  | -             | true, false                                            |
 | `solution`      | `s`        | N         | The name of the unmanaged solution to which you want to add this attribute.               | -             | String                                                 |
