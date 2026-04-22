@@ -91,6 +91,7 @@
 - [pacx solution](pacx-solution)
   - [pacx solution component](pacx-solution-component)
     - [pacx solution component add](pacx-solution-component-add)
+    - [pacx solution component addTable](pacx-solution-component-addTable)
     - [pacx solution component getDependencies](pacx-solution-component-getDependencies)
     - [pacx solution component list](pacx-solution-component-list)
     - [pacx solution component move](pacx-solution-component-move)
