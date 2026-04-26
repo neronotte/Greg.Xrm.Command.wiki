@@ -10,9 +10,9 @@ PACX is a command line tool to interact with Dynamics 365 and Power Platform env
 
 PACX mimics the behavior of [Power Platform CLI](https://learn.microsoft.com/en-us/power-platform/developer/cli/introduction) commands, but tries to overcome it's pain point and limitations.
 
-One of the key issues of PAC CLI is how it handles authentication towards an environment: you set up an authentication profile once, then set it as default, and use it for any forthcoming command. That's quite easy, but troublesome if you, like me, work on many client projects and need to switch quickly between environments.
+One of the key issues of PAC CLI is how it handles authentication to a given environment: you configure up an authentication profile once, then set it as default, and use it for any forthcoming command. That's quite easy, but troublesome if you, like me, work on many client projects and need to switch quickly between environments.
 
-
+[PACX overcomes this limitation providing 3 different ways to manage authentication profiles, described here](Authentication-Profile-Management).
 
 ## 🧩 Extendibility
 
