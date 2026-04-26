@@ -2,9 +2,10 @@
 
 ## Command Groups
 
-| Command Group                          | Description                                                  |
-|----------------------------------------|--------------------------------------------------------------|
-| [**pacx column add**](pacx-column-add) | Specialized commands to create table columns of a given type |
+| Command Group                                          | Description                                                         |
+|--------------------------------------------------------|---------------------------------------------------------------------|
+| [**pacx column add**](pacx-column-add)                 | Specialized commands to create table columns of a given type        |
+| [**pacx column conventions**](pacx-column-conventions) | Customize default conventions used while creating Dataverse columns |
 
 ## Commands
 
