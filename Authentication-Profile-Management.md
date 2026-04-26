@@ -36,8 +36,6 @@ This is designed to [mimic the **pattern used by PAC CLI**](https://learn.micros
 | 3   | **Invisible to source control.** Nothing in the repository indicates which environment should be used; the information lives only on the developer's machine.                                                                                                    |
 | 4   | **No parallelism.** You cannot reliably run two PACX commands targeting different environments at the same time.                                                                                                                                                 |
 
----
-
 ## 📂 Strategy 2 — Project-level profile (`.pacxproj` file)
 
 ### ⚙️ How it works
@@ -99,8 +97,6 @@ When a command looks for a connection to use, the lookup order is:
 | 1   | **Requires filesystem setup.** Someone must run `pacx project init` in the right folder. On a fresh clone there is nothing until that step is done.                                         |
 | 2   | **Folder-boundary limitation.** If you need to run a one-off command against a _different_ environment from inside a project folder, you must either suspend the project or use strategy 3. |
 | 3   | **Per-machine profiles still needed.** The `.pacxproj` references a profile _name_; each machine must have a profile with that exact name registered via `pacx auth create`.                |
-
----
 
 ## ⚡ Strategy 3 — Per-invocation override (`--environment` / `-env`)
 
