@@ -12,9 +12,20 @@ PACX mimics the behavior of [Power Platform CLI](https://learn.microsoft.com/en-
 
 One of the key issues of PAC CLI is how it handles authentication to a given environment: you configure up an authentication profile once, then set it as default, and use it for any forthcoming command. That's quite easy, but troublesome if you, like me, work on many client projects and need to switch quickly between environments.
 
-[PACX overcomes this limitation providing 3 different ways to manage authentication profiles](Authentication-Profile-Management).
+We solved this issue [providing 3 different strategies to manage authentication profiles](Authentication-Profile-Management).
 
-## 🧩 Extendibility
+## 🔃 Auto-update
+
+PACX has an embedded auto-update mechanism. 
+
+When you launch any command, PACX will check _in background_ for updates in the [official NuGet repo](https://www.nuget.org/packages/Greg.Xrm.Command).
+If an update is found, when the current command ends **the tool is automatically updated with the newer version**.
+
+If you want to **disable this auto-update**, you can use `pacx !config disableAutoUpdate` command.
+If you want to **re-enable the auto-update**, you can use `pacx !config enableAutoUpdate`.
+
+
+## 🧩 Extensibility
 
 PACX is designed to be easily extended with new commands or features.
 There are 2 different ways to extend the tool capabilities:
@@ -26,4 +37,3 @@ If you have created an interesting Plugin and you want to spread the word to the
 
 
 
-We solved this issue [providing different **authentication profile management** strategies](Authentication-Profile-Management).
