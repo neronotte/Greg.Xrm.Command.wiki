@@ -1,5 +1,3 @@
-# 🔐 Authentication Profile Management
-
 PACX supports three complementary strategies for telling each command _which_ Dataverse environment to connect to. Each strategy builds on the previous one, addressing its shortcomings. Understanding all three — and when to reach for each — lets you keep multiple environments and projects in flight without constantly reconfiguring things.
 
 ## 🌍 Strategy 1 — Global default profile (`pacx auth select`)
