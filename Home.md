@@ -12,6 +12,8 @@ PACX mimics the behavior of [Power Platform CLI](https://learn.microsoft.com/en-
 
 One of the key issues of PAC CLI is how it handles authentication towards an environment: you set up an authentication profile once, then set it as default, and use it for any forthcoming command. That's quite easy, but troublesome if you, like me, work on many client projects and need to switch quickly between environments.
 
+
+
 ## 🧩 Extendibility
 
 PACX is designed to be easily extended with new commands or features.
