@@ -36,5 +36,9 @@ There are 2 different ways to extend the tool capabilities:
 
 If you have created an interesting Plugin and you want to spread the word to the community, [🗣️ reach out to me](https://github.com/neronotte/Greg.Xrm.Command/discussions/new?category=show-and-tell) and I'll be glad to sponsor the tool in my pages!
 
+## 🧪💬 Experimental: Chat with the wiki
 
+**The feature below is experimental. Always double check the suggestions provided using the official help**.
+
+<script src="https://context7.com/widget.js" data-library="/neronotte/greg.xrm.command"></script>
 
