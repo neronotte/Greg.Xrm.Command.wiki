@@ -12,4 +12,16 @@ PACX mimics the behavior of [Power Platform CLI](https://learn.microsoft.com/en-
 
 One of the key issues of PAC CLI is how it handles authentication towards an environment: you set up an authentication profile once, then set it as default, and use it for any forthcoming command. That's quite easy, but troublesome if you, like me, work on many client projects and need to switch quickly between environments.
 
+## 🧩 Extendibility
+
+PACX is designed to be easily extended with new commands or features.
+There are 2 different ways to extend the tool capabilities:
+
+- 🌟 [Contributing to the Repo](https://github.com/neronotte/Greg.Xrm.Command/wiki/How-to-contribute)
+- 📦 [Creating your own, personal, public or private Tools](https://github.com/neronotte/Greg.Xrm.Command/wiki/Tools-for-PACX): a tool is a set of PACX commands packaged in a single dll file that can be deployed locally for single use scenarios, or can be made available to the community via NuGet. Follow the instructions provided by the wiki page linked above to learn how to build, package and deploy your PACX Tools. **This is the preferred approach to add context specific commands**.
+
+If you have created an interesting Plugin and you want to spread the word to the community, [🗣️ reach out to me](https://github.com/neronotte/Greg.Xrm.Command/discussions/new?category=show-and-tell) and I'll be glad to sponsor the tool in my pages!
+
+
+
 We solved this issue [providing different **authentication profile management** strategies](Authentication-Profile-Management).
