@@ -22,6 +22,7 @@ When you launch any command, PACX will check _in background_ for updates in the 
 If an update is found, when the current command ends **the tool is automatically updated with the newer version**.
 
 If you want to **disable this auto-update**, you can use `pacx !config disableAutoUpdate` command.
+
 If you want to **re-enable the auto-update**, you can use `pacx !config enableAutoUpdate`.
 
 
