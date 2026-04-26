@@ -4,7 +4,7 @@ PACX is a command line tool to interact with Dynamics 365 and Power Platform env
 
 [Click here to access the full reference of all available PACX commands](Command-Directory).
 
-## Useful articles
+## 🔐 Authentication Profile Management
 
 PACX mimics the behavior of [Power Platform CLI](https://learn.microsoft.com/en-us/power-platform/developer/cli/introduction) commands, but tries to overcome it's pain point and limitations.
 
