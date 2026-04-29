@@ -1,6 +1,6 @@
 ﻿PACX is a command line tool to interact with Dynamics 365 and Power Platform environments. It can be used to automate tasks that would otherwise require a lot of manual work. It can be also used to perform tasks that are not yet available in the official Dataverse/Power Platform user interface.
 
-It contains more than 100 commands, which are organized in a hierarchical structure (**namespaces** or **command groups**). There are **21 root namespaces**.
+It contains more than 100 commands, which are organized in a hierarchical structure (**namespaces** or **command groups**). There are **22 root namespaces**.
 
 | Namespace (command group)                      | Description                                                                                                                                 |
 |------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
@@ -22,6 +22,7 @@ It contains more than 100 commands, which are organized in a hierarchical struct
 | [**pacx table**](pacx-table)                   | Execute manipulations on Dataverse tables                                                                                                   |
 | [**pacx tool**](pacx-tool)                     | Allows adding, listing, updating and removing PACX tools                                                                                    |
 | [**pacx unifiedrouting**](pacx-unifiedrouting) | Execute manipulations on unified routing settings                                                                                           |
+| [**pacx usersettings**](pacx-usersettings)     | Sets one or more user setting properties for the specified or currently logged-in user.                                                     |
 | [**pacx view**](pacx-view)                     | Execute manipulations on Dataverse views                                                                                                    |
 | [**pacx webresources**](pacx-webresources)     | Commands to work with webresources                                                                                                          |
 | [**pacx workflow**](pacx-workflow)             | Commands to work with worflows (Power Automate Flows or legacy ones)                                                                        |
