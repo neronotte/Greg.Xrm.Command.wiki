@@ -4,7 +4,7 @@ PACX is a command line tool to interact with Dynamics 365 and Power Platform env
 
 ## 🛠️ Available commands
 
-To date, `PACX` provides _over 100 commands_, designed to simplify and/or accelerate all operations that can be performed through the _Power Platform Maker Portal_ and for which there is a concrete benefit in executing them via command line.
+To date, [`PACX` provides _over 100 commands_](Command-Directory), designed to simplify and/or accelerate all operations that can be performed through the _Power Platform Maker Portal_ and for which there is a concrete benefit in executing them via command line.
 
 The advantages of a CLI-based approach over traditional point-and-click interactions are manifold:
 
