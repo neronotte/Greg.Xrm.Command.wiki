@@ -4,7 +4,20 @@ PACX is a command line tool to interact with Dynamics 365 and Power Platform env
 
 ## 🛠️ Available commands
 
-[Click here to access the full reference of all available PACX commands](Command-Directory).
+To date, `PACX` provides _over 100 commands_, designed to simplify and/or accelerate all operations that can be performed through the _Power Platform Maker Portal_ and for which there is a concrete benefit in executing them via command line.
+
+The advantages of a CLI-based approach over traditional point-and-click interactions are manifold:
+
+* ⚙️ **Automation & Repeatability** — repetitive operations can be scripted and scheduled via cron jobs or CI/CD pipelines, virtually eliminating human error in standardized workflows.
+* ⚡ **Speed & Efficiency** — commands can be chained together to build complex workflows in just a few lines, with execution times significantly faster than manual UI navigation.
+* 📦 **Batch Execution** — the same operation can be applied across dozens or hundreds of environments and resources simultaneously, at a scale that is simply impractical through a graphical interface.
+* 🔍 **Traceability & Control** — every operation produces structured, auditable logs and can be versioned alongside application code in systems such as Git, naturally supporting a Configuration as Code approach.
+* 🔗 **DevOps/ALM Integration** — PACX runs in headless environments (servers, containers, build agents) and integrates seamlessly into modern delivery pipelines such as Azure DevOps and GitHub Actions.
+* 🤖 **AI-Readiness** — CLI tools are inherently well-suited for AI-driven automation: large language models and AI agents can invoke command-line interfaces programmatically with far greater ease than they can interact with graphical UIs, making PACX a natural integration point for AI-powered workflows and copilot scenarios on top of Power Platform.
+
+Commands are organized into semantic namespaces by "macro-topic", structured as a tree hierarchy.
+
+[Click here to access the full reference of all available commands](Command-Directory).
 
 ## 🔐 Authentication Profile Management
 
