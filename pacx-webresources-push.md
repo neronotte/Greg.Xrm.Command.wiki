@@ -59,7 +59,7 @@ Webresources/
 And you are placed under the `Webresources/home_react_source/src` folder, by typing:
 
 ```Powershell
-pacx webresources push -f $
+pacx webresources push -p $
 ```
 
 It will: 
@@ -71,13 +71,13 @@ It will:
 You can also use the $ to target a specific subfolder:
 
 ```Powershell
-pacx webresources push -f $\scripts
+pacx webresources push -p $\scripts
 ```
 
 You can also use the * wildcard in the file name to match for files with a specific extension. For example, the following command will deploy all the files with the .js extension from the current folder:
 
 ```Powershell
-pacx webresources push -f *.js
+pacx webresources push -p *.js
 ```
 
 If you want to deploy the webresources without publishing them, you can use the following command:
