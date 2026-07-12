@@ -12,35 +12,111 @@ pacx wr setOrgImage
 
 ## Usage
 
-The aim of the current command is to streamline the process of setting the logo that is shown in the of the title bar of each model driven app that is present in a given environment.
-If you want to change the logo manually, you need to leverage the _old theming_ capability, accessible via the _legacy settings UI_ under _Customizations > Themes_. You need to:
+This command updates the modern `CustomThemeDefinition` setting and the related theme webresource logo node [as described here](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/modern-theme-overrides).
 
-1. Create a new theme (from scratch or by cloning an existing default theme) --> this is required because you cannot apply a logo on one of the default themes.
-2. Set the logo on the new theme. --> The logo image should be a webresource already present in the environment.
-3. Apply the new theme to the environment by publishing it.
+### Workflow overview
 
-This command will do all these steps for you, in a single command, performing also a few consistency checks. It will:
+The command performs the following steps:
 
-1. Check whether the current environment contains a webresource whose name is passed in the `--name` argument.
-2. If present, checks if it's of the right type.
-3. Retrieves the current default legacy theme for the environment. 
-4. If the theme is a default theme, or the `--cloneTheme` argument is explicitly passed, creates a copy of the theme using the same name with suffix ` - Copy`.
-5. Sets the logo on the theme (the found or the cloned one).
-6. Publishes the theme.
+1. Connects to the current Dataverse environment.
+2. Retrieves and validates the specified logo webresource (must be PNG, JPG, or GIF).
+3. If `--appId` or `--appName` is provided, resolves the target app context.
+4. Reads the current `CustomThemeDefinition` setting value (app-level or org-level).
+5. Creates or updates the theme webresource with the new logo reference.
+6. Publishes the updated theme webresource.
 
-You can then hit F5 in your environment to see the applied logo.
-> **Please note**: The _old theming_ capability is not available in the new **Power Platform Environment Settings** App. To create modern themes you can leverage [_n.ModernThemeBuilder XrmToolbox plugin](https://www.xrmtoolbox.com/plugins/Greg.Xrm.ModernThemeBuilder/), or [do it manually](https://learn.microsoft.com/en-us/power-apps/maker/model-driven-apps/modern-theme-overrides).
-> However, modern themes does not provides any capability to change the logo, thus leveraging this PACX command is, right now, the quickest viable option to achieve this goal.
-### Usage examples
+### Important: the `--color` parameter
+
+The `--color` parameter specifies the base palette color for the theme header.
+
+**It is REQUIRED when creating a new theme for the first time.** Without it, the theme XML will be incomplete and the logo will not display in the UI.
+
+When updating an existing theme, `--color` is optional. If omitted, the existing color is preserved. If provided, it overrides the current value.
+
+
+### Scenarios
+
+#### Scenario 1: First-time setup (no theme exists)
+No `CustomThemeDefinition` setting is configured yet. The command creates a new theme webresource, adds it to the specified solution (or the default solution), and saves the setting.
+
+**`--color` is mandatory** in this case.
+
+```Powershell
+pacx webresources setEnvImage -n new_logo.png --color '#0078D4' --solution MySolution
 ```
-pacx webresources setEnvImage -n new_Logo.png
-pacx webresources setEnvImage -n new_Logo.png -c
-pacx wr setLogo -n new_Logo.png
-pacx wr setLogo -n new_Logo.png -c
+
+#### Scenario 2: First-time setup with a local theme file
+You have a local `theme.xml` file that you want to use as the base. The command reads the local file, updates the logo reference, creates the webresource, and saves both remotely and locally.
+
+If the local file already contains a `basePaletteColor`, `--color` is optional. Otherwise, it is required.
+
+```Powershell
+pacx webresources setEnvImage -n new_logo.png --localThemeFile .\new_\themes\theme.xml --solution MySolution
+```
+
+#### Scenario 3: Updating an existing remote theme
+The `CustomThemeDefinition` setting already points to a theme webresource on the server. The command retrieves the existing theme, updates the logo reference, and publishes.
+
+`--color` is optional and will override the existing color only if provided.
+
+```Powershell
+pacx webresources setEnvImage -n new_logo.png
+```
+
+#### Scenario 4: Updating an existing theme and syncing to a local file
+The theme already exists remotely. You want to update the logo and also save the updated theme XML to a local file for version control.
+
+```Powershell
+pacx webresources setEnvImage -n new_logo.png --localThemeFile .\new_\themes\theme.xml
+```
+
+#### Scenario 5: App-specific theme (instead of environment-level)
+Use `--appId` or `--appName` to set the logo for a specific Model-Driven App rather than the entire environment.
+
+```Powershell
+pacx webresources setEnvImage -n new_logo.png --appName SalesHub --color "#107C10"
+pacx webresources setEnvImage -n new_logo.png --appId 00000000-0000-0000-0000-000000000000
+```
+
+#### Scenario 6: Theme setting exists but webresource is missing
+If the `CustomThemeDefinition` setting points to a webresource that no longer exists (e.g., deleted manually), the command will fail with an error. In this case, you must either recreate the webresource manually or clear the setting and re-run the command as a first-time setup.
+
+
+### Summary table
+
+| Setting exists | Theme WR exists | Local file | `--color` required | Behavior |
+|----------------|-----------------|------------|-------------------|----------|
+| No | No | No | **Yes** | Creates new theme and setting |
+| No | No | Yes | Depends on file | Reads local file, creates WR and setting |
+| Yes | Yes | No | No | Updates remote theme |
+| Yes | Yes | Yes | No | Updates remote and saves to local |
+| Yes | No | - | - | **Error**: WR not found |
+
+### Additional examples
+
+```Powershell
+# First-time setup at environment level with a blue theme
+pacx webresources setEnvImage -n new_logo.png --color "#0078D4" --solution MySolution
+
+# Update existing theme with a new logo (no color change)
+pacx webresources setEnvImage -n new_logo_v2.png
+
+# Update existing theme and change color
+pacx webresources setEnvImage -n new_logo.png --color '#E74C3C'
+
+# Set logo for a specific app by name
+pacx webresources setEnvImage -n new_logo.png --appName SalesHub --color '#107C10'
+
+# Use a local theme file as base
+pacx webresources setEnvImage -n new_logo.png --localThemeFile .\new_\themes\theme.xml --solution MySolution
 ```
 ## Arguments
 
-| Long Name    | Short Name | Required? | Description                                                                                                              | Default value | Valid values |
-|--------------|------------|-----------|--------------------------------------------------------------------------------------------------------------------------|---------------|--------------|
-| `name`       | `n`        | Y         | The unique name of the web resource to set as the organization image. Must be a .png, .jpg or .gif image up to 200x50px. | -             | String       |
-| `cloneTheme` | `c`        | N         | If true, the theme will be cloned and the new image will be set as the organization image.                               | `False`       | true, false  |
+| Long Name        | Short Name | Required? | Description                                                                                                                                                | Default value | Valid values |
+|------------------|------------|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------|
+| `name`           | `n`        | Y         | The unique name of the web resource to set as the organization image. Must be a .png, .jpg or .gif image up to 200x48px.                                   | -             | String       |
+| `appId`          | `id`       | N         | Optional appmodule id. If provided, updates CustomThemeDefinition at app level.                                                                            | -             | String       |
+| `appName`        | `app`      | N         | Optional app unique/display name. If provided, updates CustomThemeDefinition at app level.                                                                 | -             | String       |
+| `localThemeFile` | `ltf`      | N         | Optional path to a local theme.xml file to update and/or push.                                                                                             | -             | String       |
+| `color`          | `col`      | N         | Optional base palette color for the selected app or environment theme. Required when a new theme file must be created; otherwise the logo will not appear. | -             | String       |
+| `solution`       | `s`        | N         | The solution where to save the theme webresource and setting. If not specified, the default solution is considered.                                        | -             | String       |
