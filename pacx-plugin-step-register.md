@@ -100,6 +100,19 @@ pacx plugin step register \
 ```
 
 
+**Registration with image attribute filtering** (reduce image payload):
+
+```powershell
+# Register with Pre and Post images filtered to specific attributes
+pacx plugin step register \
+  --class Account_OnUpdate_TrackChanges \
+  --message Update \
+  --table account \
+  --preImageAttributes "name,accountnumber,telephone1" \
+  --postImageAttributes "name,accountnumber"
+```
+
+
 **Global message registration** (no table specified):
 
 ```powershell
@@ -116,6 +129,8 @@ pacx plugin step register --class GlobalRecalculate_Handler --message Recalculat
 - Image names are optional - if not provided, they default to `<tablename>_pre` and `<tablename>_post`
 - The system will automatically add the registered step to the specified solution
 - Filtering attributes help optimize performance by only triggering the plugin when specific fields change
+- Use `--preImageAttributes` / `--postImageAttributes` with a comma-separated list of attribute logical names to reduce image payload size; specifying attributes implies the image is enabled
+- Attribute logical names must be lowercase, start with a letter, and contain only letters, digits, and underscores
 
 ## Arguments
 
@@ -129,8 +144,10 @@ pacx plugin step register --class GlobalRecalculate_Handler --message Recalculat
 | `order`               | `o`        | N         | Execution order of the step. Lower numbers execute first.                                                                                                         | `1`            | Int32                                      |
 | `preImage`            | `preim`    | N         | Indicates whether a PreImage must be registered on the step.                                                                                                      | `False`        | true, false                                |
 | `preImageName`        | `preimn`   | N         | Name of the PreImage. If not specified, will be set automatically as <table name>_pre                                                                             | -              | String                                     |
+| `preImageAttributes`  | `preimat`  | N         | Comma-separated list of attribute logical names to include in the PreImage. When specified, --preImage is assumed true.                                           | -              | String                                     |
 | `postImage`           | `postim`   | N         | Indicates whether a PostImage must be registered on the step.                                                                                                     | `False`        | true, false                                |
-| `postImageName`       | `postimn`  | N         | Name of the PreImage. If not specified, will be set automatically as <table name>_pre                                                                             | -              | String                                     |
+| `postImageName`       | `postimn`  | N         | Name of the PostImage. If not specified, will be set automatically as <table name>_post                                                                           | -              | String                                     |
+| `postImageAttributes` | `postimat` | N         | Comma-separated list of attribute logical names to include in the PostImage. When specified, --postImage is assumed true.                                         | -              | String                                     |
 | `description`         | `d`        | N         | Description of the plugin step.                                                                                                                                   | -              | String                                     |
 | `unsecureConfig`      | `uc`       | N         | Unsecure configuration string for the plugin step.                                                                                                                | -              | String                                     |
 | `secureConfig`        | `sc`       | N         | Secure configuration string for the plugin step.                                                                                                                  | -              | String                                     |
