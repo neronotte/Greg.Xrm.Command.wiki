@@ -28,6 +28,13 @@ Naming conventions applied automatically:
 - **Display names** for parameters/responses: inferred from the name by splitting on capital-letter boundaries — e.g. `Addend1` becomes 'Addend 1'.
 - **Publisher prefix validation**: if `--unique-name` is provided, its prefix (before `_`) must match the solution publisher prefix; mismatches are rejected.
 
+### `execute-privilege` argument logic
+
+- If `--execute-privilege` is omitted, the Custom API will be created without an associated privilege.
+- If `--execute-privilege` is provided and a privilege with that name already exists, it will be used.
+
+The `execute-privilege` argument uses a fuzzy logic to determine the actual privilege to associate with the Custom API. You can specify a substring of the actual privilege name, case insensitive (e.g. `writeaccount`) and, if not ambiguous, the command will fetch and use the actual privilege name (`prvWriteAccount`).
+
 ## Arguments
 
 | Long Name           | Short Name | Required? | Description                                                                                                                          | Default value  | Valid values                     |
