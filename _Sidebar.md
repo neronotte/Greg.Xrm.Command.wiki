@@ -40,6 +40,8 @@
   - [pacx customapi remove-param](pacx-customapi-remove-param)
   - [pacx customapi remove-response](pacx-customapi-remove-response)
   - [pacx customapi run](pacx-customapi-run)
+- [pacx data](pacx-data)
+  - [pacx data query](pacx-data-query)
 - [pacx forms](pacx-forms)
   - [pacx forms clean](pacx-forms-clean)
 - [pacx history](pacx-history)
