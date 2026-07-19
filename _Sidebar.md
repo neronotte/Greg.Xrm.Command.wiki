@@ -42,6 +42,7 @@
   - [pacx customapi run](pacx-customapi-run)
 - [pacx data](pacx-data)
   - [pacx data create](pacx-data-create)
+  - [pacx data delete](pacx-data-delete)
   - [pacx data query](pacx-data-query)
   - [pacx data update](pacx-data-update)
 - [pacx forms](pacx-forms)
