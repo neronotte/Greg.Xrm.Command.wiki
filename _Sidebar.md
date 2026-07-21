@@ -45,6 +45,7 @@
   - [pacx data delete](pacx-data-delete)
   - [pacx data query](pacx-data-query)
   - [pacx data update](pacx-data-update)
+  - [pacx data upsert](pacx-data-upsert)
 - [pacx forms](pacx-forms)
   - [pacx forms clean](pacx-forms-clean)
 - [pacx history](pacx-history)
