@@ -33,7 +33,7 @@ pacx column create --type DateTime -t tableName -n columnName --dateTimeBehavior
 | `schemaName`    | `sn`       | N         | The schema name of the attribute. If not specified, is deducted from the display name | -             | String                                                 |
 | `description`   | `d`        | N         | The description of the attribute.                                                     | -             | String                                                 |
 | `requiredLevel` | `r`        | N         | The required level of the attribute.                                                  | -             | None, SystemRequired, ApplicationRequired, Recommended |
-| `behavior`      | `dtb`      | N         | For DateTime type columns indicates the DateTimeBehavior of the column.               | `UserLocal`   | UserLocal, TimeZoneIndependent, DateOnly               |
+| `dateTimeBehavior`      | `dtb`      | N         | For DateTime type columns indicates the DateTimeBehavior of the column.               | `UserLocal`   | UserLocal, TimeZoneIndependent, DateOnly               |
 | `format`        | `dtf`      | N         | For DateTime type columns indicates the DateTimeFormat of the column.                 | `DateAndTime` | DateOnly, DateAndTime                                  |
 | `imeMode`       | `ime`      | N         | Indicates the input method editor (IME) mode for the column.                          | `Disabled`    | Auto, Inactive, Active, Disabled                       |
 | `audit`         | `a`        | N         | Indicates whether the attribute is enabled for auditing (default: true).              | -             | true, false                                            |
