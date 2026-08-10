@@ -1,5 +1,18 @@
 ﻿Creates a double column.
 
+## Usage
+
+This type of column is used for storing decimal numbers with a specified precision and range.
+In the maker UI, this column is shown as DataType=Float.
+
+```Powershell
+# Creates a simple double column with precision 2
+pacx column add double -t tableName -n columnName
+
+# Set precision and min/max values
+pacx column add double -t tableName -n columnName --precision 4 --min 0 --max 999.99
+```
+
 ## Arguments
 
 | Long Name       | Short Name | Required? | Description                                                                           | Default value | Valid values                                           |

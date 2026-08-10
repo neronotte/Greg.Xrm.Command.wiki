@@ -10,13 +10,13 @@ pacx column add currency
 
 ```Powershell
 # Creates a simple money column with precision 2
-pacx column create --type Money -t tableName -n columnName
+pacx column add money -t tableName -n columnName
 
 # Set precision and precision source
-pacx column create --type Money -t tableName -n columnName --precision 4 --precisionSource 0
+pacx column add money -t tableName -n columnName --precision 4 --precisionSource 0
 
 # Set minimum and maximum values
-pacx column create --type Money -t tableName -n columnName --min 0 --max 1000000
+pacx column add money -t tableName -n columnName --min 0 --max 1000000
 ```
 
 ## Arguments

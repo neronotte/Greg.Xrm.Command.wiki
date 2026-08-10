@@ -11,10 +11,10 @@ pacx column add yesno
 
 ```Powershell
 # Creates a simple true/false column
-pacx column create --type Boolean -t tableName -n columnName
+pacx column add boolean -t tableName -n columnName
 
 # Change the labels for True and False values
-pacx column create --type Boolean -t tableName -n columnName --trueLabel Yes --falseLabel No
+pacx column add boolean -t tableName -n columnName --trueLabel Yes --falseLabel No
 ```
 
 ## Arguments

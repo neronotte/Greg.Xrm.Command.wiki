@@ -78,6 +78,8 @@
     - [pacx plugin step list](pacx-plugin-step-list)
     - [pacx plugin step register](pacx-plugin-step-register)
     - [pacx plugin step unregister](pacx-plugin-step-unregister)
+  - [pacx plugin trace](pacx-plugin-trace)
+    - [pacx plugin trace list](pacx-plugin-trace-list)
   - [pacx plugin type](pacx-plugin-type)
     - [pacx plugin type unregister](pacx-plugin-type-unregister)
   - [pacx plugin update-framework-path](pacx-plugin-update-framework-path)

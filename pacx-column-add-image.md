@@ -3,12 +3,12 @@
 ## Usage
 
 ```Powershell
-# Creates a simple file column
-pacx column create --type File -t tableName -n columnName
+# Creates a simple image column
+pacx column add image -t tableName -n columnName
 
 # specifies the max allowed size in KB (10 MB)
-pacx column create --type File -t tableName -n columnName --maxSizeInKB 10240
-pacx column create --type File -t tableName -n columnName -maxKb 10240
+pacx column add image -t tableName -n columnName --maxSizeInKB 10240
+pacx column add image -t tableName -n columnName -maxKb 10240
 
 ```
 
@@ -16,8 +16,8 @@ You can also specify if the image column should store only thumbnail-sized image
 
 ```Powershell
 # Create image column that stores only thumbnail-sized images
-pacx column create --type Image -t tableName -n columnName --storeOnlyThumbnailImage
-pacx column create --type Image -t tableName -n columnName -thumb
+pacx column add image -t tableName -n columnName --storeOnlyThumbnailImage
+pacx column add image -t tableName -n columnName -thumb
 
 ```
 

@@ -2,10 +2,11 @@
 
 ## Command Groups
 
-| Command Group                            | Description                                           |
-|------------------------------------------|-------------------------------------------------------|
-| [**pacx plugin step**](pacx-plugin-step) | Register, unregister, enable and disable plugin steps |
-| [**pacx plugin type**](pacx-plugin-type) | Manage plugin types                                   |
+| Command Group                              | Description                                           |
+|--------------------------------------------|-------------------------------------------------------|
+| [**pacx plugin step**](pacx-plugin-step)   | Register, unregister, enable and disable plugin steps |
+| [**pacx plugin trace**](pacx-plugin-trace) | Read plugin trace logs                                |
+| [**pacx plugin type**](pacx-plugin-type)   | Manage plugin types                                   |
 
 ## Commands
 
