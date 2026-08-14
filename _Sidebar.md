@@ -47,6 +47,7 @@
   - [pacx data update](pacx-data-update)
   - [pacx data upsert](pacx-data-upsert)
 - [pacx forms](pacx-forms)
+  - [pacx forms addhandler](pacx-forms-addhandler)
   - [pacx forms clean](pacx-forms-clean)
 - [pacx history](pacx-history)
   - [pacx history clear](pacx-history-clear)
