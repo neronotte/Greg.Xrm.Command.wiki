@@ -49,6 +49,7 @@
 - [pacx forms](pacx-forms)
   - [pacx forms addhandler](pacx-forms-addhandler)
   - [pacx forms clean](pacx-forms-clean)
+  - [pacx forms removehandler](pacx-forms-removehandler)
 - [pacx history](pacx-history)
   - [pacx history clear](pacx-history-clear)
   - [pacx history get](pacx-history-get)
