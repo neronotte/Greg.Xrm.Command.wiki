@@ -121,6 +121,12 @@ For each plugin step, the following information is displayed:
 - **In Solution**: Only shown when using solution-based filtering - indicates if the step itself is a component of the specified solution
 
 
+If you specify `--format JsonFull`, also the following items are displayed:
+
+- **Filtering Attributes**: The filter attributes for the step (if any)
+- **Images**: Detailed pre/post image configuration including attributes and entity aliases
+
+
 ### Sorting Logic
 
 When filtering by table (`--table`), results are sorted by:
@@ -146,11 +152,11 @@ When filtering by table (`--table`), results are sorted by:
 
 ## Arguments
 
-| Long Name             | Short Name | Required? | Description                                                                                                                                                     | Default value | Valid values |
-|-----------------------|------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|--------------|
-| `assembly`            | `a`        | N         | Name or GUID of the plugin assembly to filter steps by.                                                                                                         | -             | String       |
-| `class`               | `c`        | N         | Name or GUID of the plugin type to filter steps by. Names support partial matching for fuzzy search.                                                            | -             | String       |
-| `table`               | `t`        | N         | Name of the table to filter steps by (e.g., account, contact). Shows all plugin steps registered for this table.                                                | -             | String       |
-| `solution`            | `s`        | N         | Name of the solution to filter steps by. Shows all plugin steps from assemblies in the specified solution. If not specified, uses the current default solution. | -             | String       |
-| `showInternalPlugins` | `all`      | N         | Include internal system plugin steps (all stages). By default, only user-manageable stages are shown (PreValidation, PreOperation, PostOperation).              | `False`       | true, false  |
-| `format`              | `f`        | N         | Output format for the results.                                                                                                                                  | `Table`       | Table, Json  |
+| Long Name             | Short Name | Required? | Description                                                                                                                                                     | Default value | Valid values          |
+|-----------------------|------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|-----------------------|
+| `assembly`            | `a`        | N         | Name or GUID of the plugin assembly to filter steps by.                                                                                                         | -             | String                |
+| `class`               | `c`        | N         | Name or GUID of the plugin type to filter steps by. Names support partial matching for fuzzy search.                                                            | -             | String                |
+| `table`               | `t`        | N         | Name of the table to filter steps by (e.g., account, contact). Shows all plugin steps registered for this table.                                                | -             | String                |
+| `solution`            | `s`        | N         | Name of the solution to filter steps by. Shows all plugin steps from assemblies in the specified solution. If not specified, uses the current default solution. | -             | String                |
+| `showInternalPlugins` | `all`      | N         | Include internal system plugin steps (all stages). By default, only user-manageable stages are shown (PreValidation, PreOperation, PostOperation).              | `False`       | true, false           |
+| `format`              | `f`        | N         | Output format for the results.                                                                                                                                  | `Table`       | Table, Json, JsonFull |
