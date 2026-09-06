@@ -172,4 +172,5 @@
 - [pacx workflow](pacx-workflow)
   - [pacx workflow activate](pacx-workflow-activate)
   - [pacx workflow deactivate](pacx-workflow-deactivate)
+  - [pacx workflow get](pacx-workflow-get)
   - [pacx workflow list](pacx-workflow-list)
