@@ -18,7 +18,7 @@ Creating a new tool is quite straightforward, just follow the steps described be
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/e97cc4f9-af14-488a-969c-6fcc52b086de)
 
-4) On the Framework selector window, select desired framework then click **Create**. Supported frameworks are **.NET 7.0** or **.NET 8.00** depending on the **pacx** version: pacx versions 1.2024.7.* or below are on .NET 7.0, while pacx versions 1.2024.9.* are on .NET 8.0 (`Greg.Xrm.Command.Interface` package, we'll see it later, should be on version 1.1.0 or upper) 
+4) On the Framework selector window, select **.NET 10** then click **Create**.
 
 ![image](https://github.com/neronotte/Greg.Xrm.Command/assets/1436173/f9545d46-39ba-4cff-82d4-8f9743b47c36)
 
