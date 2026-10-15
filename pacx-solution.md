@@ -2,9 +2,10 @@
 
 ## Command Groups
 
-| Command Group                                          | Description                                         |
-|--------------------------------------------------------|-----------------------------------------------------|
-| [**pacx solution component**](pacx-solution-component) | Actions applicable to Dataverse solution components |
+| Command Group                                              | Description                                                           |
+|------------------------------------------------------------|-----------------------------------------------------------------------|
+| [**pacx solution component**](pacx-solution-component)     | Actions applicable to Dataverse solution components                   |
+| [**pacx solution translation**](pacx-solution-translation) | Commands to export and import Dataverse solution translation packages |
 
 ## Commands
 

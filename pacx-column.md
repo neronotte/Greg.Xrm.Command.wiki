@@ -16,4 +16,5 @@
 | [**pacx column exportMetadata**](pacx-column-exportMetadata)   | Exports the metadata definition of a given column (for documentation purpose)                                                                                                                              |
 | [**pacx column getDependencies**](pacx-column-getDependencies) | Retrieves the list of solution components that depend from a given column                                                                                                                                  |
 | [**pacx column seed**](pacx-column-seed)                       | Sets the seed for a given column. Is a proxy for [SetAutoNumberSeed Action](https://learn.microsoft.com/en-us/power-apps/developer/data-platform/webapi/reference/setautonumberseed?view=dataverse-latest) |
+| [**pacx column translate**](pacx-column-translate)             | Sets localized display names for an existing column.                                                                                                                                                       |
 
