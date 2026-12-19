@@ -167,7 +167,6 @@
   - [pacx solution getDefault](pacx-solution-getDefault)
   - [pacx solution getPublisherList](pacx-solution-getPublisherList)
   - [pacx solution history](pacx-solution-history)
-    - [pacx solution history list](pacx-solution-history-list)
   - [pacx solution list](pacx-solution-list)
   - [pacx solution progress](pacx-solution-progress)
   - [pacx solution setDefault](pacx-solution-setDefault)
